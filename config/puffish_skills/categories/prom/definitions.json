@@ -1,0 +1,2048 @@
+{
+  "path_archer": {
+    "title": "§f凌 §2Путь рейнджера",
+    "description": "§7Сосредоточенный выживший получает дополнительный урон при использовании луков, арбалетов и огнестрельного оружия.\n \n§f凌 §2+1 §7Урон дальнего боя",
+    "size": 1.3,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/circle_selected.png",
+        "available": "prominent_talents:textures/frames/circle.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/ranger_path.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ranged_weapon:damage",
+          "value": 1,
+          "operation": "addition"
+        }
+      }
+    ],
+    "editor-color": "#669968",
+    "metadata": {
+      "icon": "0jhcxsny2y0mruvz"
+    }
+  },
+  "path_rogue": {
+    "title": "§f籠 §cПуть разбойника",
+    "description": "§7Профессионально владея оружием, получите небольшое количество физического урона и скорости.\n \n§f弄 §6+1 §7Физический урон\n§f籠 §e+5% §7Спешка",
+    "size": 1.3,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/circle_selected.png",
+        "available": "prominent_talents:textures/frames/circle.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/rogue_path.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.attack_speed",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.attack_damage",
+          "value": 1,
+          "operation": "addition"
+        }
+      }
+    ],
+    "editor-color": "#669968",
+    "metadata": {
+      "icon": "0jhcxsny2y0mruvz"
+    }
+  },
+  "path_fire": {
+    "title": "§f縷 §cЗнания в области пиротехники",
+    "description": "§7Хаотичное знание огня течет по вашим венам.\n \n§f縷 §6+1 §7Огневая мощь",
+    "size": 1.3,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/circle_selected.png",
+        "available": "prominent_talents:textures/frames/circle.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/path_fire.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:fire",
+          "value": 1,
+          "operation": "addition"
+        }
+      }
+    ],
+    "editor-color": "#669968",
+    "metadata": {
+      "icon": "0jhcxsny2y0mruvz"
+    }
+  },
+  "path_arcane": {
+    "title": "§f陋 §dЗагадочные знания",
+    "description": "§7Мощные загадочные знания бегут по вашим венам.\n \n§f陋 §d+1 §7Магическая сила",
+    "size": 1.3,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/circle_selected.png",
+        "available": "prominent_talents:textures/frames/circle.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/path_arcane.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:arcane",
+          "value": 1,
+          "operation": "addition"
+        }
+      }
+    ],
+    "editor-color": "#669968",
+    "metadata": {
+      "icon": "0jhcxsny2y0mruvz"
+    }
+  },
+  "path_frost": {
+    "title": "§f勒 §bЗамороженные знания",
+    "description": "§7Смертельное знание ледяной магии течет по вашим венам.\n \n§f勒 §b+1 §7Морозная сила",
+    "size": 1.3,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/circle_selected.png",
+        "available": "prominent_talents:textures/frames/circle.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/path_frost.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:frost",
+          "value": 1,
+          "operation": "addition"
+        }
+      }
+    ],
+    "editor-color": "#669968",
+    "metadata": {
+      "icon": "0jhcxsny2y0mruvz"
+    }
+  },
+  "path_protector": {
+    "title": "§f聾 §6Путь Защитника",
+    "description": "§7Рожденный защищать, получить максимальное здоровье и немного святой силы.\n \n§f牢 §c+2.5% §7Максимальное здоровье\n§f綾 §e+1 §7Святая Сила\n§f牢 §c+10% §7Самовосстановление",
+    "size": 1.3,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/circle_selected.png",
+        "available": "prominent_talents:textures/frames/circle.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/path_protector.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.max_health",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_skills:player.healing",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 1,
+          "operation": "addition"
+        }
+      }
+    ],
+    "editor-color": "#669968",
+    "metadata": {
+      "icon": "0jhcxsny2y0mruvz"
+    }
+  },
+  "fate_fire_archmage": {
+    "title": "§c壟 §cАрхимаг Огня",
+    "description": "§7Посвятите себя искусству опасной магии огня, но откажитесь от знаний об остальных стихиях.\n \n§f縷 §6+6 §7Огневая мощь\n§f雷 §d+10% §7Шанс критического удара заклинанием\n§f凌 §2-20% §7Урон дальнего боя\n \n§f鹿 §cПреданность огню\n§7Откажитесь от всех знаний о других видах магии.",
+    "size": 1.4,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/fire_archmage.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:fire",
+          "value": 6,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ranged_weapon:damage",
+          "value": -0.2,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:critical_chance",
+          "value": 0.1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:frost",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:arcane",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "extraspellattributes:converttofrost",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "extraspellattributes:converttoarcane",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "editor-color": "#00ffe4",
+    "metadata": {
+      "icon": "jlvstamh3i7o5ias"
+    }
+  },
+  "fate_high_priest": {
+    "title": "壟 §6Первосвященник",
+    "description": "§7Превратитесь в свет, став обладателем чистой святой силы, которая исцелит ваших союзников, но взамен потеряет урон.\n \n§f綾 §e+10 §7Святая Сила\n§f弄 §6-60% §7Физический урон",
+    "size": 1.4,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/cleric_path.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 10,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.attack_damage",
+          "value": -0.6,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "editor-color": "#9d00ff",
+    "metadata": {
+      "icon": "47p35zypvlpzrd0x"
+    }
+  },
+  "fate_arcane_archmage": {
+    "title": "§f壟 §dТайный архимаг",
+    "description": "§7Посвятите себя искусству загадочной тайной магии, но откажитесь от знаний об остальных элементах.\n \n§f陋 §d+6 §7Магическая сила\n§c雷 §c+25% §7Критический урон заклинаниями\n§f凌 §2-20% §7Урон дальнего боя\n \n§f鹿 §dТайная преданность\n§7Откажитесь от всех знаний о других видах магии.",
+    "size": 1.4,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/arcane_archmage.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:arcane",
+          "value": 6,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:critical_damage",
+          "value": 0.25,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ranged_weapon:damage",
+          "value": -0.2,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:fire",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:frost",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "extraspellattributes:converttofire",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "extraspellattributes:converttofrost",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "editor-color": "#00ffe4",
+    "metadata": {
+      "icon": "u230reltjteb5x59"
+    }
+  },
+  "fate_warriors_devotion": {
+    "title": "§6壟 §6Преданность воина",
+    "description": "§7Значительно увеличьте свой урон при использовании двуручного оружия за счет ваших знаний элементальной магии.\n \n§f弄 §6+10 §7Физический урон\n \n§f鹿 §6Хватка Титана\n§7При использовании двуручного оружия:\n§f弄 §6+80% §7Физический урон\n§f籠 §e-55% §7Спешка",
+    "size": 1.4,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/berserker_path.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.attack_damage",
+          "value": 10,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:arcane",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:fire",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:frost",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:soul",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "extraspellattributes:converttoarcane",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "extraspellattributes:converttofire",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "extraspellattributes:converttofrost",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "editor-color": "#3d72c2",
+    "metadata": {
+      "icon": "hlv0lga5owd0czjk"
+    }
+  },
+  "fate_decaying_devotion": {
+    "title": "§e壟 §cУгасающая преданность",
+    "description": "§7Преданность смерти. Откажитесь от тайной магии и огня, чтобы изучить распадающуюся магию Крови и Нечестивости.\n \n§f弄 §6+5 §7Физический урон\n§f凜 §2+10 §7Нечестивая сила\n§f肋 §c+10 §7Сила крови\n \n§f鹿 §cВсадник Апокалипсиса\n§7Способности рыцаря смерти и атаки руническим клинком наносят на +50% больше урона во время езды на лошади.",
+    "size": 1.4,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "death_knights:textures/icon/prom_compat/decaying_devotion.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.attack_damage",
+          "value": 5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "eternal_attributes:unholy",
+          "value": 10,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "eternal_attributes:blood",
+          "value": 10,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:arcane",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:fire",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "extraspellattributes:converttoarcane",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "extraspellattributes:converttofire",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "editor-color": "#3d72c2",
+    "metadata": {
+      "icon": "hlv0lga5owd0czjk"
+    }
+  },
+  "fate_sindorei_heritage": {
+    "title": "§a壟 §2Наследие син'дорай",
+    "description": "§7Станьте мастером оружия дальнего боя, увеличивая скорость вытягивания и делая снаряды более смертоносными, но снижая эффективность брони.\n \n§f凌 §2+5 §7Урон дальнего боя\n§f凌 §2+10% §7Урон дальнего боя\n§f凌 §2+100% §7Скорость рисования\n§f聾 §e-50% §7Эффективность брони",
+    "size": 1.4,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/legolas_legacy.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.knockback_resistance",
+          "value": -1,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ranged_weapon:damage",
+          "value": 0.1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ranged_weapon:damage",
+          "value": 5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ranged_weapon:haste",
+          "value": 1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.armor",
+          "value": -0.5,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "d2mbxjlg2z4ggye3"
+    }
+  },
+  "fate_skellaks_blessing": {
+    "title": "壟 §eБлагословение С'келлака",
+    "description": "§7Благословляет вас и вашу броню, обменивая 30% брони на истинное снижение урона и значительно увеличивая ваше максимальное здоровье.\n \n§f牢 §c+100 §7Максимальное здоровье\n§a聾 §e+30% §7Снижение ущерба\n§f聾 §e-30% §7Эффективность брони",
+    "size": 1.4,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/berserker_ignore_pain.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.max_health",
+          "value": 100,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_skills:player.resistance",
+          "value": 0.3,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.armor",
+          "value": -0.3,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.armor_toughness",
+          "value": -0.3,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "editor-color": "#30ff00",
+    "metadata": {
+      "icon": "97dunb1b5x5x8231"
+    }
+  },
+  "fate_frost_archmage": {
+    "title": "壟 §bЛедяной архимаг",
+    "description": "§7Посвятите себя искусству ледяной магии, но откажитесь от знаний об остальных стихиях.\n \n§f勒 §b+6 §7Морозная сила\n§f雷 §d+5% §7Шанс критического удара заклинанием\n§c雷 §c+20% §7Критический урон заклинаниями\n§f凌 §2-20% §7Урон дальнего боя\n \n§f鹿 §bЗамороженная преданность\n§7Откажитесь от всех знаний о других видах магии.",
+    "size": 1.4,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/frost_archmage.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:frost",
+          "value": 6,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:critical_chance",
+          "value": 0.05,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ranged_weapon:damage",
+          "value": -0.2,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:critical_damage",
+          "value": 0.2,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:fire",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:arcane",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "extraspellattributes:converttofire",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "extraspellattributes:converttoarcane",
+          "value": -1,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "editor-color": "#00ffe4",
+    "metadata": {
+      "icon": "sp922cna5stkq2gh"
+    }
+  },
+  "fate_shadow_techniques": {
+    "title": "§b壟 §9Техника теней",
+    "description": "§7Освойте технику теней и станьте смертоносным убийцей.\n \n§f籠 §e+35% §7Спешка\n§f菱 §3+6 §7Сила души\n\n§f鹿 §9Нарезка кубиками\n§7Ваши удары в ближнем бою могут попасть дважды.\nЭтот шанс увеличивается вдвое при использовании одноручного оружия.",
+    "size": 1.2,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/warrior_twinstrike.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:passive_skill",
+        "data": {
+          "passive_skill": "warriorTwinstrike"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.attack_speed",
+          "value": 0.35,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:soul",
+          "value": 6,
+          "operation": "addition"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "37nn7ezqyjfn7qpm"
+    }
+  },
+  "fate_knowledge_of_runes_stars": {
+    "title": "§f壟 §dЗнание рун и звезд",
+    "description": "§7Станьте астральным колдуном и обретите астральную силу, которая усиливает все заклинания стихий.\n \n§f稜 §d+3 §7Астральная сила\n§f雷 §d+8% §7Шанс критического удара заклинанием\n§c雷 §c+15% §7Критический урон заклинаниями\n§f凌 §2-20% §7Урон дальнего боя\n \n§f鹿 §dАстральная сила\n§7Научитесь использовать силу рун и звезд для усиления своих заклинаний, открывая Астральную силу, которая увеличивает силу всех заклинаний стихий.",
+    "size": 1.4,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/rune_of_stars.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:critical_chance",
+          "value": 0.08,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:critical_damage",
+          "value": 0.15,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:fire",
+          "value": 3,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:arcane",
+          "value": 3,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:frost",
+          "value": 3,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ranged_weapon:damage",
+          "value": -0.2,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "7xdv4qj6p7ub866s"
+    }
+  },
+  "fate_a_bards_tale": {
+    "title": "§b壟 §9Повесть барда",
+    "description": "§7Используйте волшебную гармонию музыкальных инструментов, чтобы произносить поддерживающие заклинания, укрепляя своих союзников и разрушая врагов.\n\n§f陋 §d+4.5 §7Магическая сила\n§f綾 §e+7.5 §7Святая Сила\n§f賂 §b+10% §7Ускорение заклинаний\n§f凌 §2+5 §7Урон дальнего боя\n§f凌 §2+25% §7Скорость рисования",
+    "size": 1.2,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/melody.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ranged_weapon:damage",
+          "value": 5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ranged_weapon:haste",
+          "value": 0.25,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:haste",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:arcane",
+          "value": 4.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 7.5,
+          "operation": "addition"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "9zmmgyyh97ol8a13"
+    }
+  },
+  "ascendancyCyclonicCleave": {
+    "title": "§f論 §6Циклонический раскол",
+    "description": "§7Яростно размахивайте оружием вокруг себя, двигаясь вперед, нанося урон ближайшим врагам.\nЭта атака зависит от физического урона и скорости.\n \n§fꦘ §9Последствия коррупции§7\nУвеличивает урон способности за каждую 1 порчу.\n \n§fꦙ §938+ Эффект порчи§7\n«Циклонический раскол» теперь притягивает к вам пораженных врагов.\n \n§6賂 §8§nПерезарядка: 25 с§7",
+    "size": 1.4,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/square_selected.png",
+        "available": "prominent_talents:textures/frames/square.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/ascendancy_cyclonic_cleave.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:passive_skill",
+        "data": {
+          "passive_skill": "ascendancyCyclonicCleave"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "udrj1ku6qqe174zs"
+    }
+  },
+  "ascendancyCataclysm": {
+    "title": "§f論 §6Катаклизм",
+    "description": "§7Зафиксируйтесь на месте, чтобы произнести мощное заклинание, которое заставит несколько комет опуститься по прямой перед вами.\n\nМасштабируется с максимальным из ваших атрибутов силы заклинаний Леда или Огня.\nДлится 3,5 с.\n \n§fꦘ §9Последствия коррупции§7\nУвеличивает частоту комет, позволяя получать больше комет за одно применение.\n \n§fꦙ §938+ Эффект порчи§7\nЗа каждую вызванную комету вы получаете заряд «Заклинания».\n \n§6賂 §8§nПерезарядка 70с§7",
+    "size": 1.4,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/square_selected.png",
+        "available": "prominent_talents:textures/frames/square.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/ascendancy_cataclysm.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:passive_skill",
+        "data": {
+          "passive_skill": "ascendancyCataclysm"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "gzln8dz1ob7tivtc"
+    }
+  },
+  "ascendancyRapidfire": {
+    "title": "§f論 §6Рапидфайр",
+    "description": "§7Займите огневую стойку и выпустите шквал стрел.\nВ этой стойке вы можете свободно передвигаться, но не можете совершать другие действия.\nТребуется лук или арбалет в правой руке.\nДлится 6 с.\n \n§fꦘ §9Последствия коррупции§7\nУвеличивает длительность эффекта.\n \n§fꦙ §938+ Эффект порчи§7\nКаждая третья выпущенная стрела теперь дает вам заряд «Стрельбы».\n \n§6賂 §8§nПерезарядка: 30 с§7",
+    "size": 1.4,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/square_selected.png",
+        "available": "prominent_talents:textures/frames/square.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/ascendancy_rapidfire.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:passive_skill",
+        "data": {
+          "passive_skill": "ascendancyRapidire"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "5rutvm8ojup6xc0r"
+    }
+  },
+  "ascendancySkywardSunder": {
+    "title": "§f論 §6Скайвард Сандер",
+    "description": "§7Получайте заряд Барьера за каждый заряд Мощи на себе и бросайтесь вперед, отбрасывая врагов назад и нанося удар вверх, подбрасывая вас и ваши цели в воздух, а затем швыряя их обратно на землю.\nЭта атака масштабируется в зависимости от вашего максимального атрибута атаки, дальнего боя или заклинания.\nДлится 3,0 с.\n \n§fꦘ §9Последствия коррупции§7\nУвеличивает урон способностей.\n \n§fꦙ §938+ Эффект порчи§7\n«Небесный раскол» теперь наносит противникам, пораженным во время фазы зарядки, «Знак смерти».\n \n§6賂 §8§nПерезарядка: 16 с§7",
+    "size": 1.4,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/square_selected.png",
+        "available": "prominent_talents:textures/frames/square.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/ascendancy_skyward_sunder.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:passive_skill",
+        "data": {
+          "passive_skill": "ascendancySkywardSunder"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "u8gmcq8ggpks4zh1"
+    }
+  },
+  "ascendancyRighteousHammers": {
+    "title": "§f論 §6Праведные молоты",
+    "description": "§7Призывает молоты, которые вращаются вокруг вас в течение некоторого времени, нанося ближайшим врагам урон в ближнем бою и давая вам 2% увеличение атаки в ближнем бою за каждый молот.\n \n§fꦘ §9Последствия коррупции§7\nПризовите дополнительный молот за каждые 10 порчи.\n \n§fꦙ §938+ Эффект порчи§7\nПериодически создавайте дополнительные молоты, которые ищут и поражают ближайшие цели.\n \n§6賂 §8§nПерезарядка: 60 ​​с§7",
+    "size": 1.4,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/square_selected.png",
+        "available": "prominent_talents:textures/frames/square.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/ascendancy_righteous_hammers.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:passive_skill",
+        "data": {
+          "passive_skill": "ascendancyRighteousHammers"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "qxln5dje97r09xoc"
+    }
+  },
+  "ascendancyRighteousShield": {
+    "title": "§f論 §6Щит праведности",
+    "description": "§7Пока эта способность включена, вы генерируете стек §6Golden Aegis§7 каждый раз, когда блокируете атаку. Golden Aegis увеличивает силу исцеляющих заклинаний, броню и прочность брони на 1% за стек. Максимум 15 стаков.\n \nАктивация этой способности расходует все заряды Золотой эгиды, чтобы создать щит святой энергии, который можно бросить для получения различных эффектов в зависимости от израсходованных стаков.\n \n§7§6Менее 5 стаков:§7 Щит наносит урон врагам и рикошетит 2 раза.\n§65 Стеки:§7 Щит наносит увеличенный урон врагам и рикошетит 5 раз.\n§610 Стеки:§7 Щит больше не наносит урон врагам и не рикошетит, а вместо этого пронзает и исцеляет союзников, через которых проходит.\n§615 Стеки:§7 Щит больше, наносит значительно больше урона и накладывает метку смерти, но больше не рикошетит.§7\n \n§fꦘ §9Коррупционные последствия§7\nУвеличивает максимальное количество стаков §6Golden Aegis§7 на 1 за каждые 10 повреждений.\n \n§fꦙ §938+ Эффект коррупции§7\nБудучи вставленной в слот, эта способность теперь пассивно генерирует стаки §aGolden Aegis§7.\nУрон увеличивается в зависимости от силы исцеляющих заклинаний.\n \n§6賂 §8§nПерезарядка: 6 с§7",
+    "size": 1.4,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/square_selected.png",
+        "available": "prominent_talents:textures/frames/square.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/ascendancy_righteous_shield.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:passive_skill",
+        "data": {
+          "passive_skill": "ascendancyRighteousShield"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "nrxbkbzylt7mn1by"
+    }
+  },
+  "ascendancyBoneArmor": {
+    "title": "§f論 §6Костяная броня",
+    "description": "§7Насмешите ближайших врагов и защитите себя слоем костей, получая дополнительный слой за каждого насмехающегося врага, максимум до 6.\nПри получении урона слой удаляется.\n \n§f肋 §c+1 §7Сила крови §8 (за стек)\n \n§fꦘ §9Коррупционные последствия§7\nУвеличьте продолжительность насмешки.\n \n§fꦙ §938+ Эффект коррупции§7\nПомимо насмешки ближайших врагов, вы также накладываете на них слабость.\n \n§6賂 §8§nПерезарядка: 40 с§7",
+    "size": 1.4,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/square_selected.png",
+        "available": "prominent_talents:textures/frames/square.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/ascendancy_bone_armor.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:passive_skill",
+        "data": {
+          "passive_skill": "ascendancyBoneArmor"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "9tq64hk9w5c6l1w3"
+    }
+  },
+  "ascendancyDissonance": {
+    "title": "§f論 §6Диссонанс",
+    "description": "§7Издайте разрушительный звук, оглушающий ближайших врагов и накладывающий на них негативные эффекты.\n \n§fꦘ §9Последствия коррупции§7\nКаждая точка порчи продлевает длительность эффекта.\n \n§6賂 §8§nПерезарядка: 40 с§7",
+    "size": 1.4,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/square_selected.png",
+        "available": "prominent_talents:textures/frames/square.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/ascendancy_chainbreaker.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:passive_skill",
+        "data": {
+          "passive_skill": "bardActive"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "3srmy9kzgdyct1a2"
+    }
+  },
+  "passive_skellaks_call": {
+    "title": "§f鹿 §bЗов С'келлака",
+    "description": "§7Ваши удары в ближнем бою могут вызвать с неба расплавленный молот, наносящий огненный урон вашей цели и всем ближайшим врагам.\n \nЭтот шанс удваивается для тех, кто обречен на Преданность Воина§7.",
+    "size": 1.2,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/warrior_swordfall.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:passive_skill",
+        "data": {
+          "passive_skill": "warriorSwordfall"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "g2lsa11wk5y948of"
+    }
+  },
+  "passive_focus_zone": {
+    "title": "§f鹿 §bЗона фокусировки",
+    "description": "§7После использования способности лука «Залп» войдите в состояние интенсивной концентрации.\n\nКогда вы сосредоточены, вы двигаетесь медленнее, натягивая лук, и полное натягивание занимает больше времени, но оно наносит значительно больше урона.\n \nЕсли вы используете арбалет, вместо этого немедленно получите Скрытность и Стрельбу.",
+    "size": 1.2,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/focus.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:passive_skill",
+        "data": {
+          "passive_skill": "wayfarerQuickfire"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "y2rp2hw2nwsuq5bm"
+    }
+  },
+  "passive_empower": {
+    "title": "§f鹿 §bРасширение возможностей",
+    "description": "§7Шанс при произнесении заклинания получить заряд настройки.\n \n§f鹿 §bНастройка§7\nУвеличивает урон от заклинаний определенной школы магии на +2% за стак.",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/initiate_empower.png"
+      }
+    },
+    "size": 1.2,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:passive_skill",
+        "data": {
+          "passive_skill": "initiateEmpower"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "3iehr8ovagq80w7t"
+    }
+  },
+  "passive_critical_thinking": {
+    "title": "§f鹿 §bКритическое мышление",
+    "description": "§7Уменьшает общую силу заклинаний, но увеличивает критический урон от заклинаний.\n\n§b雷 §9-25% §7Сила заклинаний\n§c雷 +75% §7Критический урон заклинаниями",
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/initiate_gambit.png"
+      }
+    },
+    "size": 1.2,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:critical_damage",
+          "value": 0.75,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:soul",
+          "value": -0.25,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": -0.25,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:fire",
+          "value": -0.25,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:frost",
+          "value": -0.25,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:lightning",
+          "value": -0.25,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:arcane",
+          "value": -0.25,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "eternal_attributes:blood",
+          "value": -0.25,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "eternal_attributes:unholy",
+          "value": -0.25,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "uebktod6deas5vfs"
+    }
+  },
+  "passive_omnivampirism": {
+    "title": "§f鹿 §bОмнивампиризм",
+    "description": "§7 Предоставляет вампиризм, который срабатывает при каждом ударе ближнего, дальнего боя или магии. \n \n§4磊 +2% §7Похищение жизни",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/omnivamp.png"
+      }
+    },
+    "size": 1.2,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:life_steal",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "editor-color": "#00efff",
+    "metadata": {
+      "icon": "4fe9gmscb3uy2jyk"
+    }
+  },
+  "passive_disable_leap": {
+    "title": "§f鹿 §bУправление ногами",
+    "description": "§7Вы больше не прыгаете вперед при атаке оружием и получаете бонус к скорости передвижения 5% на 4 секунды после удара по врагу.§7.",
+    "size": 1.2,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "minecraft:textures/mob_effect/speed.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:passive_skill",
+        "data": {
+          "passive_skill": "noCombatLeap"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "g2lsa11wk5y948of"
+    }
+  },
+  "passive_enable_leap": {
+    "title": "§f鹿 §bВключить скачок",
+    "description": "§7Теперь вы прыгаете вперед при атаке оружием.§7.",
+    "size": 1.2,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/warrior_swordfall.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:passive_skill",
+        "data": {
+          "passive_skill": "combatLeap"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "g2lsa11wk5y948of"
+    }
+  },
+  "health+2.5%": {
+    "title": "§f牢 §c+2.5% §7Максимальное здоровье",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/health.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.max_health",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "editor-color": "#ff00a6",
+    "metadata": {
+      "icon": "7pb0tmzh3a2xteus"
+    }
+  },
+  "roll_distance+8%_roll_cooldown-5%": {
+    "title": "§f牢 §3+8% §7Дальность качения",
+    "description": "§f牢 §3-5% §7Перезарядка броска",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/dodge_greater.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "combatroll:distance",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "combatroll:recharge",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "editor-color": "#639c85",
+    "metadata": {
+      "icon": "9f88jakd7r5i4181"
+    }
+  },
+  "roll_distance+4%_roll_cooldown-2%": {
+    "title": "§f牢 §3+4% §7Дальность качения",
+    "description": "§f牢 §3-2% §7Перезарядка броска",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/dodge_greater.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "combatroll:distance",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "combatroll:recharge",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "editor-color": "#00ff9f",
+    "metadata": {
+      "icon": "npxf3a8d02l1ropw"
+    }
+  },
+  "jump+4%": {
+    "title": "§f牢 §3+4% §7Высота прыжка",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/jump.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_skills:player.jump",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "editor-color": "#0031ff",
+    "metadata": {
+      "icon": "1hrwee7u81tpie3b"
+    }
+  },
+  "armor+8%": {
+    "title": "§f聾 §e+8% §7Эффективность брони",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/armor.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.armor",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "editor-color": "#474ab8",
+    "metadata": {
+      "icon": "ke3ib6o83u4rmshd"
+    }
+  },
+  "toughness+5%": {
+    "title": "§b聾 §3+5% §7Прочность брони",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/toughness.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.armor_toughness",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "editor-color": "#30ff00",
+    "metadata": {
+      "icon": "7iymm263ogvwi0mx"
+    }
+  },
+  "melee_damage+3.5%": {
+    "title": "§f弄 §6+3.5% §7Физический урон",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/attack.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.attack_damage",
+          "value": 0.035,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "editor-color": "#00efff",
+    "metadata": {
+      "icon": "0t1l4wesv67w4zpo"
+    }
+  },
+  "lethality+3.5%": {
+    "title": "§f磊 §c+3.5% §7Смертельность",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/lethality.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "obscure_api:penetration",
+          "value": 0.035,
+          "operation": "addition"
+        }
+      }
+    ],
+    "editor-color": "#00efff",
+    "metadata": {
+      "icon": "4fe9gmscb3uy2jyk"
+    }
+  },
+  "magic_resistance+5%": {
+    "title": "§f怒 §b+7.5 §7Сопротивление магии",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/magic_pen.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominent:magic_resistance",
+          "value": 7.5,
+          "operation": "addition"
+        }
+      }
+    ],
+    "editor-color": "#00efff",
+    "metadata": {
+      "icon": "4fe9gmscb3uy2jyk"
+    }
+  },
+  "ranged_damage+3%": {
+    "title": "§f凌 §2+3% §7Урон дальнего боя",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/ranged.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ranged_weapon:damage",
+          "value": 0.03,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "editor-color": "#669968",
+    "metadata": {
+      "icon": "0jhcxsny2y0mruvz"
+    }
+  },
+  "attack_speed+2%": {
+    "title": "§f籠 §e+2% §7Спешка",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/attack_speed.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.attack_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "editor-color": "#ffe500",
+    "metadata": {
+      "icon": "zxactenjj1ajaqye"
+    }
+  },
+  "movement_speed+3%": {
+    "title": "§f牢 §a+3% §7Скорость движения",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/move_speed.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.movement_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "editor-color": "#5aa758",
+    "metadata": {
+      "icon": "545voaik7uzcf3mh"
+    }
+  },
+  "holy_power+3%_self_healing+3%": {
+    "title": "§f綾 §e+3% §7Святая Сила",
+    "description": "§f牢 §c+3% §7Самовосстановление",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/healing.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_skills:player.healing",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "editor-color": "#7f7f7f",
+    "metadata": {
+      "icon": "m8nd3t327jsczqnb"
+    }
+  },
+  "stamina+10%": {
+    "title": "§e牢 §e+10% §7Выносливость",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/stamina.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_skills:player.stamina",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "editor-color": "#ff5300",
+    "metadata": {
+      "icon": "k1xeqvyw9djsf58e"
+    }
+  },
+  "fire_power+3%_critical_chance+1%": {
+    "title": "§f縷 §6+3% §7Огневая мощь",
+    "description": "§f雷 §d+1% §7Шанс критического удара заклинанием",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/fire.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:fire",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:critical_chance",
+          "value": 0.01,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "editor-color": "#d3622c",
+    "metadata": {
+      "icon": "k8moz0bep6poeume"
+    }
+  },
+  "frost_power+3%_spell_haste+1%": {
+    "title": "§f勒 §b+3% §7Морозная сила",
+    "description": "§f賂 §b+1% §7Ускорение заклинаний",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/frost.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:frost",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:haste",
+          "value": 0.01,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "editor-color": "#00ffff",
+    "metadata": {
+      "icon": "gf315xif2stdqahr"
+    }
+  },
+  "arcane_power+3%_critical_damage+1%": {
+    "title": "§f陋 §d+3% §7Магическая сила",
+    "description": "§c雷 §c+1% §7Критический урон заклинаниями",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/arcane.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:arcane",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:critical_damage",
+          "value": 0.01,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "editor-color": "#dc23ce",
+    "metadata": {
+      "icon": "3fcigw6fsrjushua"
+    }
+  }
+}

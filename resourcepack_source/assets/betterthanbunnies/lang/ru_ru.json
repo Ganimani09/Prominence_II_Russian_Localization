@@ -1,0 +1,16 @@
+{
+  "config.betterthanbunnies.cat.general.name": "Общие Настройки",
+  "config.betterthanbunnies.cat.general.desc": "Общие настройки, не подходящие ни к какой другой категории.",
+  "config.betterthanbunnies.cat.outfit.name": "Настройки Нарядов",
+  "config.betterthanbunnies.cat.outfit.desc": "Настройки, касающиеся кроликов в нарядах.",
+  "config.betterthanbunnies.prop.fancyChance.name": "Шанс Элегантного Кролика",
+  "config.betterthanbunnies.prop.fancyChance.desc": "Шанс кроликов носить части своего наряда, в процентах% (0-100)",
+  "config.betterthanbunnies.prop.hatChance.name": "Шанс Шляпы",
+  "config.betterthanbunnies.prop.hatChance.desc": "Шанс кроликов носить шляпы в своем наряде, в процентах% (0-100)",
+  "config.betterthanbunnies.prop.monocleChance.name": "Шанс Монокля",
+  "config.betterthanbunnies.prop.monocleChance.desc": "Шанс кроликов носить монокль в своем наряде, в процентах% (0-100)",
+  "config.betterthanbunnies.prop.pipeChance.name": "Шанс Трубки",
+  "config.betterthanbunnies.prop.pipeChance.desc": "Шанс кроликов иметь трубку в своем наряде, в процентах% (0-100)",
+  "config.betterthanbunnies.prop.suitChance.name": "Шанс Костюма",
+  "config.betterthanbunnies.prop.suitChance.desc": "Шанс кроликов носить костюм в своем наряде, в процентах% (0-100)"
+}

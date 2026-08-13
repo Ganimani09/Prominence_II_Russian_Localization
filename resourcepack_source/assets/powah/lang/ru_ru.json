@@ -1,0 +1,13 @@
+{
+  "block.powah.deepslate_uraninite_ore": "Глубоководная уранинитовая руда",
+  "block.powah.deepslate_uraninite_ore_dense": "Глубоководная уранинитовая руда (плотная)",
+  "block.powah.deepslate_uraninite_ore_poor": "Глубоководная уранинитовая руда (плохая)",
+  "tag.item.c.blue_ices": "Голубой лед",
+  "tag.item.c.dry_ices": "Сухой лед",
+  "tag.item.c.ices": "Любой лед",
+  "tag.item.c.packed_ices": "Упакованный лед",
+  "tag.item.c.raw_uraninite_ores": "Необработанные уранинитовые руды",
+  "tag.item.c.regular_ices": "Лед",
+  "tag.item.c.uraninite_blocks": "Уранинитовые блоки",
+  "tag.item.c.uraninite_ores": "Уранинитовые руды"
+}

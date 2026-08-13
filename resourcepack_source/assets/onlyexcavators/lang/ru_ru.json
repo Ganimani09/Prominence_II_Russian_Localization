@@ -1,0 +1,15 @@
+{
+  "item.onlyexcavators.wooden_excavator": "Деревянный Экскаватор",
+  "item.onlyexcavators.stone_excavator": "Каменный Экскаватор",
+  "item.onlyexcavators.iron_excavator": "Железный Экскаватор",
+  "item.onlyexcavators.gold_excavator": "Золотой Экскаватор",
+  "item.onlyexcavators.lapis_excavator": "Ляпис-экскаватор",
+  "item.onlyexcavators.redstone_excavator": "Редстоун Экскаватор",
+  "item.onlyexcavators.diamond_excavator": "Алмазный экскаватор",
+  "item.onlyexcavators.emerald_excavator": "Изумрудный экскаватор",
+  "item.onlyexcavators.obsidian_excavator": "Обсидиановый экскаватор",
+  "item.onlyexcavators.netherite_excavator": "Незеритовый экскаватор",
+  "key.category.onlyexcavators.showoutline": "ТолькоЭкскаваторы",
+  "key.onlyexcavators.showoutline": "Включить/отключить структуру",
+  "itemGroup.onlyexcavators.onlyexcavators": "Только Экскаваторы"
+}

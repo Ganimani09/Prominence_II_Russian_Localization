@@ -1,0 +1,23 @@
+{
+  "emi.category.ad_astra.nasa_workbench": "Верстак НАСА",
+  "emi.category.ad_astra_giselle_addon.automation_nasa_workbench": "Автоматизированный рабочий стол НАСА",
+  "emi.category.chipped.alchemy_bench": "Алхимическая скамейка",
+  "emi.category.chipped.botanist_workbench": "Верстак ботаника",
+  "emi.category.chipped.carpenters_table": "Стол плотника",
+  "emi.category.chipped.glassblower": "Стеклодув",
+  "emi.category.chipped.loom_table": "Ткацкий станок",
+  "emi.category.chipped.mason_table": "Стол Мейсон",
+  "emi.category.chipped.mechanist_workbench": "Верстак механика",
+  "emi.category.chipped.tinkering_table": "Стол для мастеринга",
+  "emi.category.emicompat.spell_binding": "Таблица привязки заклинаний",
+  "emi.category.enchanted.byproduct": "Ведьмина печь",
+  "emi.category.enchanted.distilling": "Винокурня",
+  "emi.category.enchanted.spinning_": "Прялка",
+  "emi.category.enchanted.witch_cauldron": "Ведьмин котел",
+  "emi.category.enchanted.kettle": "Чайник",
+  "emi.category.enchanted.rite": "Магия Круга",
+  "emi.category.enchanted.mutandis": "Мутандис",
+  "emi.category.enchanted.mutandis_extremis": "Мутандис Экстремис",
+  "emi.compat.enchanted.required_altar_power": "Требуемая сила алтаря: %s",
+  "emi.compat.enchanted.altar_power": "Мощность: %s"
+}

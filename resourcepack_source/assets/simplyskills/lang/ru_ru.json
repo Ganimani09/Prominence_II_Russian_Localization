@@ -1,0 +1,8 @@
+{
+  "text.autoconfig.simplyskills.option.client.DASScaleWithPointsSpent": "Шкала DAS с потраченными баллами",
+  "text.autoconfig.simplyskills.option.client.DASScaleWithPointsSpent.@Tooltip": "Если установлено значение true, DAS будет масштабироваться в зависимости от потраченных баллов. Если установлено значение false, DAS будет масштабироваться в зависимости от общего количества баллов (как израсходованных, так и неизрасходованных).",
+  "text.autoconfig.simplyskills.option.misc.promCorruptionMax": "Максимум коррупции",
+  "text.autoconfig.simplyskills.option.misc.promCorruptionMax.@Tooltip": "Максимальный уровень коррупции, от которого должны выигрывать способности. Любая порча выше этого уровня не даст дополнительных преимуществ для способностей.",
+  "text.autoconfig.simplyskills.option.misc.promCorruptionMulti": "Мультипликатор коррупции",
+  "text.autoconfig.simplyskills.option.misc.promCorruptionMulti.@Tooltip": "Уменьшение этого множителя уменьшит преимущества, которые способности получают от уровня коррупции."
+}

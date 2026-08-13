@@ -1,0 +1,12 @@
+{
+  "itemGroup.reinnovation": "Reinnovation",
+  "block.reinnovation.sculk_transmitter": "Передатчик скалка",
+  "block.reinnovation.sculk_receiver": "Приемник скалка",
+  "block.reinnovation.dripleaf_launcher": "Капельниковая катапульта",
+  "block.reinnovation.copper_drain": "Предметный сток",
+  "block.reinnovation.harvester": "Комбайн",
+  "subtitles.reinnovation.transmit": "Передан сигнал скалка",
+  "subtitles.reinnovation.launch": "Активируется запускатель каплистебля",
+  "subtitles.reinnovation.drain": "Предметы сливаются",
+  "subtitles.reinnovation.harvest": "Комбайн вращается"
+}

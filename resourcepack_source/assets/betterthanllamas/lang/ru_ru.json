@@ -1,0 +1,23 @@
+{
+  "config.betterthanllamas.cat.general.name": "Общие Настройки",
+  "config.betterthanllamas.cat.general.desc": "Общие настройки, не подходящие ни к какой другой категории.",
+  "config.betterthanllamas.cat.outfit.name": "Настройки Нарядов",
+  "config.betterthanllamas.cat.outfit.desc": "Настройки, касающиеся лам в нарядах.",
+  "config.betterthanllamas.prop.applyOn.name": "Применить Мод На",
+  "config.betterthanllamas.prop.applyOn.desc": "На какие виды лам применить мод?",
+  "config.betterthanllamas.prop.fancyChance.name": "Шанс Элегантной Ламы",
+  "config.betterthanllamas.prop.fancyChance.desc": "Шанс лам носить части своего наряда, в процентах% (0-100)",
+  "config.betterthanllamas.prop.hatChance.name": "Шанс Шляпы",
+  "config.betterthanllamas.prop.hatChance.desc": "Шанс лам носить шляпы в своем наряде, в процентах% (0-100)",
+  "config.betterthanllamas.prop.monocleChance.name": "Шанс Монокля",
+  "config.betterthanllamas.prop.monocleChance.desc": "Шанс лам носить монокль в своем наряде, в процентах% (0-100)",
+  "config.betterthanllamas.prop.pipeChance.name": "Шанс Трубки",
+  "config.betterthanllamas.prop.pipeChance.desc": "Шанс лам иметь трубку в своем наряде, в процентах% (0-100)",
+  "config.betterthanllamas.prop.bowtieChance.name": "Шанс Галстука-Бабочки",
+  "config.betterthanllamas.prop.bowtieChance.desc": "Шанс лам носить галстук-бабочку в своем наряде, в процентах% (0-100)",
+  "config.betterthanllamas.prop.fezChance.name": "Шанс Феса",
+  "config.betterthanllamas.prop.fezChance.desc": "Шанс лам носить фес в своем наряде, в процентах% (0-100)",
+  "config.betterthanllamas.prop.moustacheChance.name": "Шанс Усиков",
+  "config.betterthanllamas.prop.moustacheChance.desc": "Шанс лам носить усики в своем наряде, в процентах% (0-100)",
+  "splash.llamaDay": "С Днем Ламы!"
+}

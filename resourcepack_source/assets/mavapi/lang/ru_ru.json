@@ -1,0 +1,11 @@
+{
+  "mavapi.mod.minecraft": "Шахтерское ремесло",
+  "mavapi.variant.minecraft.lucy": "Люси",
+  "mavapi.variant.minecraft.wild": "Дикий",
+  "mavapi.variant.minecraft.gold": "Золото",
+  "mavapi.variant.minecraft.cyan": "Голубой",
+  "mavapi.variant.minecraft.blue": "Синий",
+  "mavapi.bucket.format": "%s %s (%s)",
+  "mavapi.bucket.translation.baby": "Малыш",
+  "mavapi.bucket.translation.adult": "Взрослый"
+}

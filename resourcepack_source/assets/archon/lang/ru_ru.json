@@ -1,0 +1,18 @@
+{
+  "item.archon.soul": "Душа",
+  "item.archon.spell_tome": "Книга заклинаний",
+  "item.archon.soul_tome": "Том души",
+  "enchantment.archon.reaping": "Жатва",
+  "enchantment.archon.reaping.desc": "Мобы оставляют свои души после смерти",
+  "summon.archon.hound_pack": "Стая гончих",
+  "summon.archon.silver_swarm": "Серебряный рой",
+  "summon.archon.archer": "Лучник",
+  "summon.archon.twin_knights": "Рыцари-близнецы",
+  "summon.archon.titan": "Титан",
+  "summon.archon.deathstrider": "Смертельный Страйдер",
+  "text.archon.current_summon": "Вызов: %s",
+  "text.archon.summon_none": "Призыв: Нет",
+  "text.archon.undead.power": "Сила души: %s",
+  "text.archon.undead.souls": "Души: %s",
+  "text.archon.no_summons": "У этого персонала нет повестки!"
+}

@@ -1,0 +1,13 @@
+{
+  "item.megacells.mana_storage_cell_16m": "16-мегапиксельная ячейка хранения маны",
+  "item.megacells.mana_storage_cell_1m": "МЕГА-ячейка хранения маны объемом 1 МБ",
+  "item.megacells.mana_storage_cell_256m": "256-мегабайтная ячейка хранения маны",
+  "item.megacells.mana_storage_cell_4m": "МЕГА-ячейка хранения маны 4M",
+  "item.megacells.mana_storage_cell_64m": "64-мегабайтная ячейка хранения маны",
+  "item.megacells.mega_mana_cell_housing": "МЕГА Корпус ячейки маны",
+  "item.megacells.portable_mana_cell_16m": "Портативная ячейка маны емкостью 16 м",
+  "item.megacells.portable_mana_cell_1m": "Портативная ячейка маны 1М",
+  "item.megacells.portable_mana_cell_256m": "Портативная ячейка маны емкостью 256 м",
+  "item.megacells.portable_mana_cell_4m": "Портативная ячейка маны 4M",
+  "item.megacells.portable_mana_cell_64m": "Портативная ячейка маны емкостью 64 МБ"
+}

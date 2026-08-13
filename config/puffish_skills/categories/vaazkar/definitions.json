@@ -1,0 +1,179 @@
+{
+  "dmg+5": {
+    "title": "§f弄 §6+5% §7Урон, нанесенный §cВаазкаром",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/fire.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominent:artifact_damage",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      }
+    ],
+    "editor-color": "#ff00a6",
+    "metadata": {
+      "icon": "bkuisnsd4bko11eg"
+    }
+  },
+  "health+5": {
+    "title": "§f牢 §c+5% §7Максимальное здоровье",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "simplyskills:textures/icons/prom_compat/health.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.max_health",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "editor-color": "#ff00a6",
+    "metadata": {
+      "icon": "vt5q3v2tr9v4ow8e"
+    }
+  },
+  "phase+tank": {
+    "title": "§f鹿 §6Мгновенное пламя",
+    "description": "§cЗаменяет Стену пламени\n \n§7Направьте пламя внутри себя, заставив «Стену пламени» начать действовать сразу после блока и сократить время ее восстановления до 10 секунд.\n \n§e牢 §c+20 §7Реабсорбция",
+    "size": 1.5,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominent:textures/item/artifacts/vaazkar/vaazkar_item.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominent:artifact_phase",
+          "value": 1,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "extraspellattributes:reabsorption",
+          "value": 20,
+          "operation": "addition"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "n241yslto644cv8k"
+    }
+  },
+  "phase+support": {
+    "title": "§f鹿 §6Защитное пламя",
+    "description": "§cЗаменяет Стену пламени\n \n§7Пламя, создаваемое вашей Стеной пламени, больше не наносит урон врагам, но исцеляет ближайших игроков на 3% вашего максимального здоровья.\n \n§f綾 §e+5§7 Святая Сила",
+    "size": 1.5,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominent:textures/item/artifacts/vaazkar/vaazkar_item.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominent:artifact_phase",
+          "value": 2,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 5,
+          "operation": "addition"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "znbglilmbdnzro1x"
+    }
+  },
+  "phase+bruiser": {
+    "title": "§f鹿 §6Огненный шторм",
+    "description": "§cЗаменяет Стену пламени\n \n§7Высвобождает Стену пламени, вызывая Огненный шторм, который наносит 5% максимального урона здоровью в секунду, в два раза больше.\n \n§fꦘ §9+20§7 Коррупция",
+    "size": 1.5,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominent:textures/item/artifacts/vaazkar/vaazkar_item.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "eldritch_end:corruption",
+          "value": 20,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominent:artifact_phase",
+          "value": 3,
+          "operation": "addition"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "eqvex0gqoc0c3krb"
+    }
+  }
+}

@@ -1,0 +1,2131 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "main_story"
+	group: "3DBADFFDA1FDAD84"
+	icon: {
+		Count: 1
+		id: "ftbquests:custom_icon"
+		tag: {
+			Icon: "eldritch_end:textures/icon/corruption.png"
+		}
+	}
+	id: "33AB3D787DE6F0E5"
+	images: [
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 2.5d
+			image: "minecraft:block/campfire_fire"
+			rotation: 0.0d
+			width: 2.5d
+			x: -12.240476190476194d
+			y: 1.928571428571452d
+		}
+		{
+			dependency: "7CBAFED315D614C3"
+			height: 2.0d
+			image: "minecraft:block/cobweb"
+			rotation: 0.0d
+			width: 2.0d
+			x: -13.5d
+			y: -1.5d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 1.5d
+			image: "betterend:textures/particle/jungle_spore_1.png"
+			rotation: 0.0d
+			width: 1.5d
+			x: -5.5d
+			y: 1.0d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 2.0d
+			image: "endrem:block/ancient_portal_frame_top"
+			rotation: 0.0d
+			width: 2.0d
+			x: -9.470068027210893d
+			y: 2.5d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 2.5d
+			image: "bosses_of_mass_destruction:textures/particle/magic_circle_23.png"
+			rotation: 0.0d
+			width: 2.5d
+			x: -3.648639455782323d
+			y: 2.0535714285714164d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 2.0d
+			image: "betternether:block/blackstone_furnace_front_on"
+			rotation: 0.0d
+			width: 2.0d
+			x: -11.970068027210893d
+			y: 4.0d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 2.5d
+			image: "minecells:textures/mob_effect/frozen.png"
+			rotation: 0.0d
+			width: 2.5d
+			x: -9.470068027210893d
+			y: 5.0d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 1.4954166666666664d
+			image: "prominent:textures/text/dimensionalthreats.png"
+			rotation: 0.0d
+			width: 9.7d
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 2.0d
+			image: "endrem:textures/backgrounds/advance_back.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: -3.612585034013591d
+			y: 2.0535714285714306d
+		}
+		{
+			height: 1.0d
+			image: "ftbteams:textures/add.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -35.0d
+			y: -27.5d
+		}
+		{
+			dependency: "18E337BC1F3F75FD"
+			height: 1.0d
+			image: "soulsweapons:item/lord_soul_rose"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.647108843537431d
+			y: 5.17738095238095d
+		}
+		{
+			dependency: "18E337BC1F3F75FD"
+			height: 1.0d
+			image: "soulsweapons:item/lord_soul_day_stalker"
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.055272108843546d
+			y: 6.218197278911568d
+		}
+		{
+			dependency: "18E337BC1F3F75FD"
+			height: 1.0d
+			image: "soulsweapons:item/lord_soul_white"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.647108843537431d
+			y: 7.17738095238095d
+		}
+		{
+			dependency: "18E337BC1F3F75FD"
+			height: 20.0d
+			image: "prominent:textures/other/tear_in_space.png"
+			rotation: 0.0d
+			width: 24.48979591836735d
+			x: -7.5d
+			y: 10.5d
+		}
+		{
+			dependency: "245E77F81FB78B58"
+			height: 4.901960784313726d
+			image: "eldritch_end:textures/icon/faceless_head.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: -4.6869047619047635d
+			y: 14.392857142857153d
+		}
+		{
+			dependency: "7CBAFED315D614C3"
+			height: 2.0d
+			image: "prominent:item/demonic_essence"
+			rotation: 0.0d
+			width: 2.0d
+			x: -10.948979591836732d
+			y: -1.392857142857146d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7023C0EC0A4686E2"]
+			description: [
+				"&eРекомендуемый уровень: 15"
+				""
+				"&7&oПерчатка, некогда бдительный наблюдатель и первый вестник Пустоты, теперь пал в темные объятия Пустоты. Будучи одним из вестников Бездны, он теперь угрожает уничтожением своему собственному царству."
+				""
+				"&7&oВы можете найти Перчатку запертой в монолитной тюрьме. Разбей его глаз, и ты высвободишь теперь испорченное существо."
+				""
+				"&eСовет: &7У этого босса сильные удары, и он может выстрелить в вас, если вы играете на нормальном или сложном уровне сложности! Попробуйте уклоняться или создавать защитные зелья!"
+				""
+				"&8Английский"
+				"{@pagebreak}"
+				"&eНивел Рекомендуем: 15"
+				""
+				"&7&oЭль-Гуантелете, один из линчевателей и первый вестник Пустоты, сейчас он попал под эль-оскуро Абразо дель Васио. Esclavizado как один из наших Heraldos, аменаса с уничтожением своей собственности в Пустоте."
+				""
+				"&7&oМожно попасть в тюрьму в монолитной тюрьме. Rompe su ojo y desatarás a la bestia ahora corrompida."
+				""
+				"&eСовет: &7Я думаю, что вы можете атаковать, если сможете сбить мяч в сложной игре в обычном или сложном режиме! Намерение уклониться от атак или защитных мер."
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_complete: true
+			id: "1B76F8D3B54F3FE6"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "466ECA697E5C8AD1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7D169777B9E97386"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "3E8C67962908DCE1"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							lottery_id: "prominent:t3_trinket_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "02C6DBCB367222B8"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							lottery_id: "prominent:resource_1_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:gauntlet"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:textures/boss_icons/guantlet.png"
+					}
+				}
+				id: "0F843C913D775125"
+				title: "Убейте Перчатку Пустоты"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &cПерчатка, Первый Вестник Пустоты"
+			x: -12.204761904761916d
+			y: 2.3214285714285765d
+		}
+		{
+			dependencies: ["7CBAFED315D614C3"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&eРекомендуемый уровень: 10"
+				"&cЛучше подходит для дальнего боя"
+				""
+				"&7&oДавно умершие души всех королей Королевства Ли'релл были воскрешены и испорчены неизвестной силой, теперь известной как одинокий монстр по имени Ночной Лич."
+				""
+				"&7&oНочной лич обитает на поверхности Верхнего мира. Ищите его в более холодных биомах, среди остатков разрушенной башни."
+				""
+				"&7&oЧтобы найти эту структуру, используйте Звезды Душ, брошенные нежитью, которые приведут вас к башне."
+				""
+				"&eСовет: &7Это босс дальнего боя. Используйте летающего средства передвижения, если вы играете в ближнем бою, или лук в качестве дополнительного оружия!"
+				""
+				"&8Английский"
+				"{@pagebreak}"
+				"&eНивель Рекомендуем: 10"
+				"&cРекомендуется для Arqueros y Magos."
+				""
+				"&7&oLas almas de los antiguos reyes del Reino de Ly'rell, quienes han Fallecido hase Mucho Tiempo, han Sido Resucitadas y Cortras una Fuerza desconocida, formando un gran monstruo ahora conocido como el Liche Nocturno."
+				""
+				"&7&oВ биомах больше фри, в остатках большого вращающегося торфа, я увидел их в ловушках."
+				""
+				"&7&oЧтобы встретиться с этой структурой, используйте звезды Альмы, когда криатуры не умерли, и вы можете сделать это."
+				""
+				"&eСовет: &7Este jefe es rango, usa una montura voladora si eres melee, o un arco como Arma Secondaria!"
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:textures/boss_icons/night_lich.png"
+				}
+			}
+			id: "49C9DC2F3D131A14"
+			rewards: [
+				{
+					id: "347448D4FD9CD997"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "5F09631C2FF6849A"
+					item: "things:hardening_catalyst"
+					type: "item"
+				}
+				{
+					id: "5B17EB28419D8EE6"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							lottery_id: "prominent:mariums_weaponry_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [
+				{
+					count: 4L
+					id: "3B40E2130DDD7AD3"
+					item: "bosses_of_mass_destruction:soul_star"
+					title: "&dСоберите как минимум 4 Звезды Души и используйте их, чтобы найти Башню Ночного Лича, а затем используйте их на Пьедесталах."
+					type: "item"
+				}
+				{
+					entity: "bosses_of_mass_destruction:lich"
+					icon: "bosses_of_mass_destruction:mob_ward"
+					id: "3B2643FC0AFF3B8B"
+					title: "&9Победить Ночного Лича"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&f &9Ночной лич, король всех королей"
+			x: -13.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["48AADA398DC4E940"]
+			description: [
+				"&eРекомендуемый уровень: 25"
+				""
+				"&7Чернокаменный голем, последний Вестник Пустоты, — грозное существо, которого можно вызвать с помощью ритуала в Пустоте."
+				""
+				"&7Постройте платформу 9x9 из любого вида черного камня с точеными полированными держателями для черного камня в середине каждой стороны."
+				"&7Поместите осколок позолоченного черного камня в каждый держатель, чтобы начать ритуал."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&eНивел Рекомендуется: 25"
+				""
+				"&7Эль Голем Пьедра Негра, последний Вестник Пустоты, — это грозный голем, который может быть вызван в ходе ритуала в Пустоте."
+				""
+				"&7Постройте платформу 9x9, используя любой тип Негра Пьедра, с поддержкой Негра Пьедра Пулида Синселада на медио-де-Када Ладо."
+				"&7Соберите фрагмент черной земли, который может быть использован для проведения ритуала."
+				""
+				"&8Испанский"
+			]
+			id: "5063E49140A8BB20"
+			rewards: [
+				{
+					id: "692FA0E0AC7B298F"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "365D3A6A691F099B"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "624F3B98F9A601A1"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "104172CD740809C7"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							lottery_id: "prominent:resource_1_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [{
+				entity: "adventurez:blackstone_golem"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:textures/boss_icons/blackstone_golem.png"
+					}
+				}
+				id: "5663873E5843130D"
+				title: "Убейте Чернокаменного голема."
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &cЧернокаменный голем"
+			x: -11.949829931972808d
+			y: 4.00595238095238d
+		}
+		{
+			dependencies: ["383590146CEEB423"]
+			description: [
+				"&eРекомендуемый уровень: 35"
+				""
+				"&7Останки Старого Чемпиона можно найти в могиле, спрятанной под землей в Верхнем мире. Эта похожая на скелет фигура, которая когда-то была великим чемпионом, теперь одержима другим существом."
+				""
+				"&8Его атаки вращаются вокруг того, защищен ли он, и переключается между защитными стойками во время атак."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&eНивел Рекомендовано: 35"
+				""
+				"&7Los Restos del Viejo Campeón se encuentran en su tumba, oculta bajo tierra en el Supramundo. Это элегантная фигура, которая, возможно, была еще большим кампеоном, и она была посещена для других целей."
+				""
+				"&8Мы атаковали, когда были защищены, альтернативно между защитными позициями и атаками."
+				""
+				"&8Испанский"
+			]
+			id: "759AA6DD39277704"
+			rewards: [
+				{
+					id: "09826DC6C54E3B82"
+					item: {
+						Count: 1
+						id: "simplyswords:runic_greataxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6E37D66FCBBFD2D7"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "52BC5C50CEF6CA0F"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [{
+				entity: "soulsweapons:draugr_boss"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:textures/boss_icons/the_fallen_icon.png"
+					}
+				}
+				id: "2C3EE780FC4E8C0E"
+				title: "&7Одолеть останки старого чемпиона"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &9Останки старого чемпиона"
+			x: -7.470068027210893d
+			y: 4.0d
+		}
+		{
+			dependencies: ["759AA6DD39277704"]
+			description: [
+				"&eРекомендуемый уровень: 40"
+				""
+				"&7Обсидилит, живой монолит, является опорой влияния Бездны в Конце."
+				""
+				"&7Располагается на собственной платформе, гигантской жуткой конструкции, которую можно найти плавающей в конце. Чтобы он появился, используйте глаз Эндера на вершине его платформы."
+				""
+				"&eСовет:&7 Возьмите с собой кирку!"
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&eНивел Рекомендуется: 40"
+				""
+				"&7Obsidilith, el monolito viviente, эс-эль-столб влияния дель-васио в Эль-Энде."
+				""
+				"&7Убикадо на собственной платформе, гигантская и экстраординарная структура, которая находится на плаву в Эль-Энде. Для вызова используйте окончание на платоформе."
+				""
+				"&eСовет: &7Trae un pico!"
+				""
+				"&8Испанский"
+			]
+			id: "103203350DABF6BB"
+			rewards: [
+				{
+					id: "0BCA9A9F79729399"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "40F2B08C36A0CE8B"
+					item: "bosses_of_mass_destruction:mob_ward"
+					type: "item"
+				}
+				{
+					id: "0570B3A44D8F91AA"
+					item: "bosses_of_mass_destruction:levitation_block"
+					type: "item"
+				}
+				{
+					id: "2DDF9907F58C329F"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:obsidilith"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:textures/boss_icons/obsidilith.png"
+					}
+				}
+				id: "722BFEAA5498B1FC"
+				title: "Убейте &5Обсидилит."
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &dСтолп Пустоты, Обсидилит"
+			x: -7.470068027210893d
+			y: 2.0d
+		}
+		{
+			dependencies: ["103203350DABF6BB"]
+			description: [
+				"&eРекомендуемый уровень: 50"
+				""
+				"&7Суть конца; «Глаз Края» был испорчен присутствием пустоты и превратился в ужасающее существо. Теперь его необходимо спасти от влияния пустоты, чтобы установить баланс в теперь уже опустошенном измерении."
+				""
+				"&7Глаз можно призвать только в Глазном святилище. Храм построен на основе обсидиановой платформы 5×5 и слоя плачущего обсидиана по центру 3×3. На всех четырех углах необходимо разместить концевой стержень. На вершине святилища вы принесете в жертву яйцо дракона. Глаз можно вызвать только в Конечном измерении."
+				""
+				"{image:a_overrides:textures/quests/indiction/eye_shrine.png ширина:200 высота:120 выравнивание:1}"
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&eНивел Рекомендуется: 50"
+				""
+				"&7La esencia pura del End; «Охо дель Эндер» оказался коррумпированным из-за присутствия в отпуске и превратился в ужасную криатуру. Сейчас нужно спасти это злокачественное влияние, чтобы восстановить равновесие в этом опустошенном измерении."
+				""
+				"&7Эль-Охо может быть вызван только в Сантуарио-дель-Охо. Сантуарио представляет собой платформу из обсидиана 5х5 и центральную крышку из обсидиана 3х3. На каждой границе куатро нужно остановиться на конце. В храме святилища вам предстоит принести в жертву человека дракона. Один только Охо может вызвать вызов в измерении Конца."
+				""
+				"{image:a_overrides:textures/quests/indiction/eye_shrine.png ширина:200 высота:120 выравнивание:1}"
+				""
+				"&8Испанский"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "a_overrides:textures/quests/icon/the_eldritch_eye.png"
+				}
+			}
+			id: "0E567E587E669BED"
+			rewards: [
+				{
+					id: "5E60883C821CB3E5"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "73120B643C6ABF1C"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "169BCF5304D7C2A1"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+				{
+					id: "397707E437B10320"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							lottery_id: "prominent:t4_trinket_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [{
+				entity: "eldritch_end:eye"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "a_overrides:textures/quests/icon/the_eldritch_eye.png"
+					}
+				}
+				id: "5A3673477EA57892"
+				title: "Убить Жуткий Глаз"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &dЖуткий глаз"
+			x: -3.6384353741496867d
+			y: 2.030612244897938d
+		}
+		{
+			dependencies: ["5063E49140A8BB20"]
+			description: [
+				"&eРекомендуемый уровень: 30"
+				""
+				"&7Этот гигантский глаз служит вечным наблюдателем Тюрьмы Проклятых, обитая в собственном Логове глубоко в Тюрьме."
+				""
+				"&7Чтобы бросить ему вызов, сначала нужно получить Виноградную руну на Прогулке осужденных. С помощью этой руны получите доступ в Логово и сразитесь лицом к лицу в бою."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&eНивель Рекомендуем: 30"
+				""
+				"&7Este ojo gigante sirve como el vigilante eterno de la Prisión de los Condenados, residiendo en su propia Guarida, a las profundidades de la Prisión."
+				""
+				"&7Чтобы выйти из дома, сначала необходимо получить руну Вида на Пасео-де-лос-Конденадос. Если это руна, вступите в гвардию и вступите в бой с врагом."
+				""
+				"&8Испанский"
+			]
+			id: "383590146CEEB423"
+			rewards: [
+				{
+					id: "74C32AE494757CF7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1F3AF87B2C2E9CB1"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "7237C0B7606FEE11"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							lottery_id: "prominent:resource_1_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [{
+				entity: "minecells:conjunctivius"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:textures/boss_icons/conjuctivius.png"
+					}
+				}
+				id: "009152F0C0BE39FA"
+				title: "Победить Конъюнктивиуса"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &9Конъюктивиус, Смотритель тюрьмы"
+			x: -9.470068027210893d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1B76F8D3B54F3FE6"]
+			description: [
+				"&eРекомендуемый уровень: 20"
+				""
+				"&7&oЖан, некогда благородный и великий изумрудный дракон, пал жертвой темных щупалец Пустоты. Теперь испорченная и поглощенная гневом Бездны, она обитает в самом сердце Конца, теперь известная как Дракон Края."
+				""
+				"&7&oЭто непростая задача, поскольку Бездна наделила ее огромными силами, движимыми сильной и неутолимой яростью, известной как Эндер."
+				""
+				"&7&oЧтобы открыть древний портал в Край, ты должен найти двенадцать из шестнадцати уникальных глаз. Эти глаза разбросаны по бескрайним просторам Верхнего мира и горящим глубинам Пустоты."
+				""
+				"&8Английский"
+				"{@pagebreak}"
+				"&eНивель Рекомендуем: 10"
+				""
+				"&7&oЖан, благородный и великий дракон Эсмеральда, погиб в лас-оскурас гаррас дель Васио. Сейчас коррупция и поглощение мира мисмо, Ронда ради Корасона Конца, знание сейчас как Дракона Края."
+				""
+				"&7&oЭлла не эс ип рето сенсильо, может быть, эль Васио ле ха отторгадо может стать грозным, импульсивным для ярости фуэрте и ненасытной мысли, как Эндер."
+				""
+				"&7&oЧтобы разблокировать античный портал в конце, необходимо выполнить команду doce de los dieciséis ojos únicos. Это все, что осталось от большого расширения Верхнего мира и глубоких пыланий Пустоты."
+				""
+				"&8Испанский"
+			]
+			id: "48AADA398DC4E940"
+			rewards: [
+				{
+					id: "544D6EE6AB75D837"
+					item: {
+						Count: 1
+						id: "minecraft:elytra"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3437FBE6631BF571"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+				{
+					id: "39AAC0CCD8746B5F"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "05C94CD2F3BBBF9B"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							lottery_id: "prominent:t4_trinket_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "71E0F64FB8098A44"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:textures/boss_icons/dragon.png"
+					}
+				}
+				id: "028D2778B20852AA"
+				title: "Убить Эндер Дракона"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &dДжин, Падший дракон"
+			x: -9.470068027210893d
+			y: 2.5d
+		}
+		{
+			dependencies: ["214E47AB3004E7D3"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&o&7\"Огнерожденный, желаю тебе удачи в путешествии по этой неизведанной земле."
+				""
+				"&o&7Я буду сообщать вам обо всем новом в этой книге. Не забудьте также прочитать другие руководства и информацию, написанные предыдущим огнерожденным."
+				""
+				"&o&7Не ищите их немедленно, убедитесь, что вы достаточно хорошо подготовлены, мы не знаем их силы."
+				""
+				"&o&7Не обязательно преследовать обоих, просто дайте мне информацию о любом из них, этого будет достаточно, чтобы понять, что происходит на самом деле."
+				""
+				"&7&8- Скеллак"
+			]
+			hide_until_deps_complete: false
+			hide_until_deps_visible: true
+			icon: "ftbquests:book"
+			id: "7CBAFED315D614C3"
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "&8[Нажмите, чтобы прочитать больше]"
+			tasks: [{
+				id: "444189B4E513644B"
+				title: "Продолжать"
+				type: "checkmark"
+			}]
+			title: "&6&lПролог: &e&lПадшие короли"
+			x: -12.234693877551024d
+			y: -3.464285714285708d
+		}
+		{
+			dependencies: ["0E567E587E669BED"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&eОтправляйтесь в Вааз и встретьтесь со Скеллаком в тронном зале."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&eПутешествие в Вааз и знакомство со Скеллаком в зале Троно."
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:item/skellak_spawn_egg"
+				}
+			}
+			id: "63A18694A9470D66"
+			rewards: [{
+				advancement: "prominent:molten_core"
+				auto: "enabled"
+				criterion: ""
+				icon: "prominent:molten_core"
+				id: "1D40A53ECB061059"
+				title: "&6Огненное ядро"
+				type: "advancement"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "&8[Нажмите, чтобы прочитать больше]"
+			tasks: [{
+				icon: "prominent:flameborn_stone"
+				id: "10A54494875097FE"
+				title: "Используйте Камень Огнерожденного и найдите С'келлака."
+				type: "custom"
+			}]
+			title: "&eНаграда С'келлака"
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0E567E587E669BED"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&7Сущность Эндера была побеждена, но ее сущность вырвалась из пустой пустоты, и в Конце образовался разлом. Что-то приближается."
+				""
+				"&7В глубине души странные голоса шепчут &8&o\"Король в желтом уже близко\"&r."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&7La Esencia del Ender была сорвана, но ее мысль сбежала из отпуска, и уна Печаль была сформирована в End. Algo se acerca."
+				""
+				"&7En lo profundo del End, дополнительные голоса сейчас звучат &8&o\"Эль Рей в Амарилло приближается\"&r."
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "ftbquests:book"
+			id: "18E337BC1F3F75FD"
+			rewards: [{
+				id: "2C782D1FC3BF8165"
+				item: "prominent:music_disc_festivities"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "&8[Нажмите, чтобы прочитать историю]"
+			tasks: [{
+				id: "25E42BD5FCDFACD1"
+				title: "Продолжать"
+				type: "checkmark"
+			}]
+			title: "&6&lГлава II:&e Новый конец"
+			x: -2.4676870748299393d
+			y: 5.377380952380989d
+		}
+		{
+			dependencies: ["18E337BC1F3F75FD"]
+			description: [
+				"&eВторжение на данный момент остановлено.&r"
+				""
+				"&6\"Мы должны подготовиться к тому, что нас ждет впереди — к новой незнакомой нам форме магии, известной как порча. Я отправлюсь на поиски нового материала, который мог бы дать нам шанс бороться с ней."
+				""
+				"&6Что касается тебя, то расплавленное ядро ​​— не что иное, как сосуд. Вам понадобятся сущности древних существ. После использования эти сущности дадут ему возможность создавать грозные артефакты. Ваша миссия — получить их», — объяснил &e&oС'келлак."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&eВторжение было задержано, сейчас.&r"
+				""
+				"&6\"Мы должны подготовиться к тому, что происходит - это новая магическая форма, которую мы потеряли, зная, что она коррупция. Я нахожусь в новом материале, который дает возможность противостоять ей."
+				""
+				"&6Когда вы это сделали, это Núcleo Fundido не больше, чем получатель. Necesitarás las esencias de seres antiguos. Una vez dominadas, estas esencias lo empoderarán to forjar artefacto. Ты миссион эс получить.» &e&oобъяснение С'келлак."
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "spell_power:textures/mob_effect/critical_damage.png"
+				}
+			}
+			id: "777FC868034D4BA5"
+			rewards: [{
+				id: "14BC34CA5ACF9748"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.25d
+			subtitle: "&8[Нажмите, чтобы прочитать историю]"
+			tasks: [{
+				id: "308FF619B83911E7"
+				title: "Продолжать"
+				type: "checkmark"
+			}]
+			title: "&eНеизвестная сила"
+			x: -3.6511904761904717d
+			y: 6.250000000000007d
+		}
+		{
+			dependencies: ["777FC868034D4BA5"]
+			description: [
+				"&eРекомендуемый уровень: 50"
+				""
+				"&7Монарх Хаоса, источник большинства несчастий, обладает мощной демонической сущностью."
+				""
+				"&7Чтобы призвать монарха, вам необходимо получить осколок неопределенности и использовать его на Чернокаменном постаменте."
+				""
+				"&7Из-за своей природы он будет оказывать непредсказуемое воздействие на вас и ваше окружение."
+			]
+			hide_until_deps_visible: true
+			icon: "prominent:demon_essence"
+			id: "45A926EF078F465E"
+			rewards: [
+				{
+					id: "4FF3029DF16C29F1"
+					item: "prominent:demon_essence"
+					type: "item"
+				}
+				{
+					id: "79CB012999BF6FF3"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "&7Полон ненависти и коррупции."
+			tasks: [
+				{
+					entity: "soulsweapons:chaos_monarch"
+					icon: {
+						Count: 1
+						id: "soulsweapons:chaos_crown"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "277B6B1BC747DB9D"
+					title: "&7Победить &cМонарха Хаоса"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "75385D410EEB02D4"
+					item: "soulsweapons:blackstone_pedestal"
+					title: "Получите пьедестал из черного камня."
+					type: "item"
+				}
+				{
+					id: "42B1D124D2C1C05C"
+					item: "soulsweapons:shard_of_uncertainty"
+					title: "Получите осколок неопределенности"
+					type: "item"
+				}
+			]
+			title: "&cДемоническая сущность"
+			x: -5.186904761904778d
+			y: 5.285714285714285d
+		}
+		{
+			dependencies: ["777FC868034D4BA5"]
+			description: [
+				"&eРекомендуемый уровень: 50"
+				""
+				"&7Применив Сущность Вечера на Алтаре Убывающей Луны, вы вернете истинного наследника обратно в его первоначальное тело. Это приведет к призыву Падшей иконы, жестокой усиленной версии Возвращающегося рыцаря с быстрой и опасной второй фазой. При вызове он подействует на всех, кто находится поблизости, слабостью, тошнотой и медлительностью."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&eНивел Рекомендуется: 50"
+				""
+				"&7Если использовать Essence of Eventide на Антигуо-Лунарном Алтаре, он перейдет в исходное состояние. Это результат призыва к иконе Кайдо, жестокой версии и еще одного будущего Антигуо Кампеона, с быстрым и быстрым шагом во второй раз. Когда он звонил, он страдал от слабости, тошноты и усталости, и это действительно так."
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_visible: true
+			icon: "prominent:glory_essence"
+			id: "7C7838CB12D2C972"
+			rewards: [
+				{
+					id: "114FBE48AC53C28D"
+					item: "prominent:glory_essence"
+					type: "item"
+				}
+				{
+					id: "301A8E41E98B7A3D"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "&7От того, кто когда-то был чемпионом"
+			tasks: [{
+				entity: "soulsweapons:moonknight"
+				icon: "soulsweapons:iron_skull"
+				id: "433CB31E80566625"
+				title: "Победите иконку &dFallen."
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6Сущность славы"
+			x: -5.579761904761909d
+			y: 6.214285714285722d
+		}
+		{
+			dependencies: ["777FC868034D4BA5"]
+			description: [
+				"&eРекомендуемый уровень: 50"
+				""
+				"&7Необходимо использовать Ракушечный Рог, найденный в глубоком замерзшем океане. Призовите ее в Ледяном лабиринте, возле воды."
+				""
+				"&7Во время боя пусть она ослабнет, иначе она не умрет."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&eНивел Рекомендуется: 50"
+				""
+				"&7Необходимо использовать Куэрно в глубине океана. Ламала в Лаберинто-де-Хьело, серка-дель-гуа."
+				""
+				"&7Al luchar, debe ser debilitada, o de lo contrario no caerá."
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_visible: true
+			icon: "prominent:wrath_essence"
+			id: "569B422A5AE03E53"
+			rewards: [
+				{
+					id: "15234597F3615533"
+					item: "prominent:wrath_essence"
+					type: "item"
+				}
+				{
+					id: "4D3FB39B7963C4F1"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "&7Из духа великого лидера"
+			tasks: [{
+				entity: "aquamirae:captain_cornelia"
+				icon: "aquamirae:shell_horn"
+				id: "0A7FC00545E75EB6"
+				title: "&7Одолеть &dПризрак капитана Корнелии"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&bСущность гнева"
+			x: -5.1869047619047635d
+			y: 7.142857142857146d
+		}
+		{
+			dependencies: ["5472D472A72B4DB9"]
+			description: [
+				"&7Первобытное семя творения, &9Первобытная Бездна&7 имеет наибольшее влияние космических ужасов. Это испорченная земля со своим испорченным образом жизни, известным как &9aberrations&7."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&7Примитивная семья творения, &9Abismo Primordial&7, оказывает наибольшее влияние на космические ужасы. Это коррумпированная поверхность с собственной формой коррумпированной жизни, которая известна как &9aberraciones&7."
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_visible: true
+			icon: "eldritch_end:abysmal_fronds"
+			id: "601BDBA6DF073CB0"
+			rewards: [
+				{
+					id: "20AF3FB04172CD7D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7D147DFCB62331BF"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.2d
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [{
+				biome: "eldritch_end:primordial_abyss"
+				icon: "eldritch_end:abysmal_fronds"
+				id: "5849FCE25177F4E9"
+				title: "Посетите Первозданную Бездну"
+				type: "biome"
+			}]
+			title: "&9Первобытная бездна"
+			x: 0.276360544217674d
+			y: 5.945238095238103d
+		}
+		{
+			dependencies: ["5472D472A72B4DB9"]
+			description: [
+				"&7Гастурийские пустоши — это пустынная земля, полная шипов, известных как &eШпильные шипы&7. Некоторые из этих шипов сделаны из неизвестного металла, благословленного Хастуром. Это может быть лучшим способом борьбы с коррупцией."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&7Эль Desierto Hasturiano эс уна tierra desolada llena de picos que sonocidos como los &ePinchos de Espiral&7. Некоторые из этих фотографий содержат устаревший металл, созданный Хастуром. Это лучший способ борьбы с коррупцией."
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_visible: true
+			icon: "eldritch_end:hasturian_moss"
+			id: "2500331DBBD67515"
+			rewards: [
+				{
+					id: "652F23E5179D282C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "26BC7C66C6002DA0"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.2d
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [{
+				biome: "eldritch_end:hasturian_wastes"
+				icon: "eldritch_end:hasturian_moss"
+				id: "3C7ECD7B595CB560"
+				title: "Посетите Гастурийские пустоши"
+				type: "biome"
+			}]
+			title: "&6Гастурийские пустоши"
+			x: 0.2916666666666643d
+			y: 7.034523809523826d
+		}
+		{
+			dependencies: ["18E337BC1F3F75FD"]
+			description: [
+				"&7После поражения Ока на конец повлияли высшие силы пустоты, &dкосмические ужасы&7. Жуткие существа, несущие в себе чистую порчу."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				""
+				"&7После падения Эль-Охо, Эль-Энд стал причиной воздействия превосходящих сил, &dлос-ужасов космоса&7. Seres ancestrales que llevan crupción pure en sus vens."
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "eldritch_end:aberration_heart"
+			id: "5472D472A72B4DB9"
+			shape: "diamond"
+			size: 1.25d
+			subtitle: "&8[Нажмите, чтобы прочитать историю]"
+			tasks: [{
+				id: "07CED6DB48113EC0"
+				title: "Продолжать"
+				type: "checkmark"
+			}]
+			title: "&eВлияние Бездны"
+			x: -1.0440476190476247d
+			y: 6.250000000000007d
+		}
+		{
+			dependencies: ["601BDBA6DF073CB0"]
+			description: [
+				"&eАберрации.&7 Это ужасающие существа, обитающие в Изначальной Бездне. Будьте осторожны с ними, когда они ударят вас, они наложат на вас &9corruption&7, который можно стакать. Вы не хотите, чтобы они ударили вас несколько раз."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&eLas Aberraciones.&7 Сын ужасных ужасов, обитающих в el Abismo Primordial. Десять мест с элласами, когда вы забиваете, вы применяете &9corrupción&7, и это накапливается. Нет сомнений в том, что вы можете потерять все время."
+				""
+				"&8Испанский"
+			]
+			id: "250AEC20271670DC"
+			rewards: [
+				{
+					id: "74384560D55D0246"
+					item: "eldritch_end:aberration_heart"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7F7158B6AE0A9C1E"
+					item: "eldritch_end:aberration_limb"
+					type: "item"
+				}
+				{
+					id: "6B18659A64643BC2"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [{
+				entity: "eldritch_end:aberration"
+				icon: "eldritch_end:aberration_limb"
+				id: "5320BD9556152B9B"
+				title: "&8Очистить аберрации"
+				type: "kill"
+				value: 50L
+			}]
+			title: "&eОчищение аберраций"
+			x: 1.577380952380942d
+			y: 5.932482993197297d
+		}
+		{
+			dependencies: ["2500331DBBD67515"]
+			description: [
+				"&7Металл из Шпильных Шипов, &2Etyr&7, обладает уникальным свойством: он &2устойчив к порче&7. Мы могли бы использовать этот металл, чтобы не дать космическим ужасам испортить конец."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&7Металло Пикос-де-Агухас, &2Etyr&7, является единственной собственностью: &2устойчиво к коррупции&7. Мы можем использовать этот металл, чтобы предотвратить то, что космические ужасы нарушат Конец."
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_visible: true
+			id: "40BF64AA85FF6010"
+			rewards: [
+				{
+					id: "4C9534C42B2996FE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1CDAA49449A21A15"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [{
+				id: "3E1F65C1ABAE9FCB"
+				item: "eldritch_end:etyr_ingot"
+				type: "item"
+			}]
+			title: "&2Борьба с коррупцией"
+			x: 1.577380952380942d
+			y: 7.054931972789134d
+		}
+		{
+			dependencies: ["6EEFBD329C02E34A"]
+			description: [
+				"&6\"Начнем подготовку к призыву."
+				""
+				"&6Во-первых, нам понадобится пьедестал призыва», — объяснил &e&oС'келлак."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&6\"Начнём подготовку к вызову."
+				""
+				"&6Примерно, нам нужен пьедестал призыва.» &e&oобъяснение С'келлака."
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "4AEBBAD5C5474582"
+			rewards: [
+				{
+					id: "4FEB878C30483E7D"
+					type: "xp"
+					xp: 175
+				}
+				{
+					id: "0C41207DC801BC52"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [{
+				id: "09F7148E11D7AB38"
+				item: "archon:summoning_pedestal"
+				type: "item"
+			}]
+			title: "&eЗаточение Бездны"
+			x: -3.9700680272108926d
+			y: 10.0d
+		}
+		{
+			dependencies: ["4AEBBAD5C5474582"]
+			description: [
+				"&6\"Для этого нет ничего более прочного, чем пепельный камень, выкованный прямо из глубин Вааза. Этого должно быть достаточно, чтобы уловить его сущность, но боюсь, я не знаю, что вы можете высвободить в этом процессе", - сказал &e&oС'келлак"
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&6\"Нет, больше всего времени потребуется для того, чтобы пройти обучение, и направляйтесь прямо в глубины Вааза. Этого достаточно для того, чтобы атаковать вашу сущность, но мне кажется, что это не то, что нужно в процессе." &e&oДиджо С'келлак."
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_complete: true
+			icon: "prominent:empty_vessel"
+			id: "3FEF5FC9AB6C6AAE"
+			rewards: [{
+				id: "471E486F532A0EEA"
+				item: "prominent:empty_vessel"
+				type: "item"
+			}]
+			shape: "octagon"
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [{
+				id: "28BE3CCC9574A4ED"
+				title: "Продолжать"
+				type: "checkmark"
+			}]
+			title: "&eСосуд"
+			x: -6.970068027210893d
+			y: 9.5d
+		}
+		{
+			dependencies: ["3FEF5FC9AB6C6AAE"]
+			description: [
+				"&6\"Он ждёт тебя. Поднеси этот пьедестал к концу и помести две сущности конца, жемчужину Края и кристалл Края. Будь готов и не забудь поймать его. У тебя есть мое благословение, дитя. " &e&oС'келлак сказал"
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&6\"Те это эсперандо. Лёва это пьедестал в Конец и колока дос эсенсиас дель Конец, перла де Эндер и кристалл дель Конец. Приготовься, и не останешься в стороне. Тиенес мой изгиб, мой мальчик." &e&oДиджо С'келлак."
+				""
+				"&8Испанский"
+			]
+			icon: "archon:end_essence"
+			id: "173314BDF690683E"
+			rewards: [
+				{
+					id: "0C4C0CE22BAC24C1"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "08148C17CC7568EA"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [
+				{
+					count: 2L
+					id: "1920BD6A823B9D7E"
+					item: "archon:end_essence"
+					type: "item"
+				}
+				{
+					id: "38594AAF825AD872"
+					item: "minecraft:end_crystal"
+					type: "item"
+				}
+				{
+					id: "6F816197EE03C601"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			title: "&eСтранный ритуал"
+			x: -9.470068027210893d
+			y: 11.0d
+		}
+		{
+			dependencies: ["173314BDF690683E"]
+			description: [
+				"&7Глубоко внутри разлома конца можно увидеть существо размером с человека, читающее неизвестное заклинание. Ваш ритуал сможет прервать его и заставить направиться на вас."
+				""
+				"&7Нулл — мощный и ловкий босс, он телепортируется каждый раз, когда вы его ударяете, и порождает миньонов, которые атакуют вас. Никогда не прекращайте атаковать его, иначе он заживет."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&7В глубине скорби дель Конец вы можете увидеть фигуру таманьо земного человека и потерянного человека. Ваш ритуал прервался и был вынужден выйти на улицу."
+				""
+				"&7Null es un jefe poderoso y ágil; Если вы телепортируетесь каждый раз, когда вы будете бить и собирать эсбиррос для атаки. Обеспечьте защиту от нападения или противодействия тому, что произошло."
+				""
+				"&8Испанский"
+			]
+			icon: "mcda:upgrade_core_void"
+			id: "67DD847F1737097C"
+			rewards: [
+				{
+					id: "14CE356155EABB81"
+					item: "prominent_ost:music_disc_time_flows"
+					type: "item"
+				}
+				{
+					id: "4B3C8DF6DCE47A91"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "77D96FCD6F20B4E8"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							lottery_id: "prominent:resource_1_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.45d
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [{
+				entity: "archon:null"
+				icon: "powah:ender_core"
+				id: "1A0B9A7E5B466268"
+				title: "&dПризвать и победить Нуля"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &dNull, Сущность Бездны"
+			x: -11.570068027210892d
+			y: 9.975d
+		}
+		{
+			dependencies: ["18E337BC1F3F75FD"]
+			description: [
+				"&6\"Это еще не конец. Это была всего лишь тень, и теперь, с этим разломом, боюсь, мы не сможем этого сделать."
+				""
+				"&r&6Если только... мы не воспользуемся против них их собственной силой. Мы могли бы поймать одного из вестников пустоты внутри сосуда и с его помощью собрать их силу. Но сначала сделай себе оружие получше, а я сделаю корабль.»&e&o С'келлак сказал."
+				""
+				"&eВыполните цепочку заданий &cКузница С'келлака&e, чтобы получить дополнительную информацию о создании артефактного оружия."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&6\"Это не закончилось. Это не эра, большая, что была мрачна, и сейчас, с этой грустью, тем, что не было podramos hacerlo."
+				""
+				"&r&6A menos que... usemos su propio poder contra ellos. Мы можем обратиться к одному из посланников, отправленных получателю, и с его помощью, чтобы получить его. Прежде всего, изготовьте лучшую оружие, и вы станете получателем. »&e&o от С'келлака."
+				""
+				"&eПроведите линию миссий &cКузницы С'келлака&e, чтобы получить дополнительную информацию о создании артефактного оружия."
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "6EEFBD329C02E34A"
+			rewards: [
+				{
+					id: "0C0D89333847D8F0"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "17C60BE7957D6B9B"
+					item: "prominent_ost:music_disc_iv"
+					type: "item"
+				}
+				{
+					id: "3C0A05193B0CF55D"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [{
+				id: "27B44E04748B6582"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "prominent:artifacts"
+					}
+				}
+				title: "&6Создайте свой артефакт"
+				type: "item"
+			}]
+			title: "&eРазлом Конца"
+			x: -2.4700680272108926d
+			y: 8.5d
+		}
+		{
+			dependencies: ["67DD847F1737097C"]
+			description: [
+				"&7&oПрямо перед заключением Нуля он успешно наложил заклинание. Из разлома появилось большое чудовищное существо."
+				""
+				"&6\"Здесь Безликий, ещё один вестник пустоты и корень порчи", &e&oС'келлак сказал"
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&7&oКак раз перед помещением в нуль, войдите в систему и выйдите из него. Una gran criatura monstruosa apareció desde la grieta."
+				""
+				"&6\"Эль Игното здесь, другие вестники отпуска, и источник коррупции" &e&oДиджо С'келлак."
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_visible: true
+			icon: "ftbquests:book"
+			id: "245E77F81FB78B58"
+			shape: "diamond"
+			size: 1.25d
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [{
+				id: "55B2EEFDAFAC3D0C"
+				title: "Продолжать"
+				type: "checkmark"
+			}]
+			title: "&6&lГлава III: &eЛик Пустоты"
+			x: -14.5d
+			y: 10.483333333333348d
+		}
+		{
+			dependencies: ["7CD3D2757242817B"]
+			description: [
+				"&eРекомендуемый уровень: 50"
+				""
+				"&7В самом сердце влияния Бездны, Первозданной Бездне, вы можете вызвать вестника пустоты, хрюкающее безликое существо с его темным ритуалом, разбив сердце аберрации в середине."
+				""
+				"&6\"Осторожно, просто ослабьте его, и я попытаюсь спустить его в Вааз, чтобы поймать в ловушку навечно. Судьба миров на вас." &eС'келлак сказал"
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&eНивел Рекомендуется: 50"
+				""
+				"&7В сердце влияния на отпуск, в изначальном абизме, он может вызвать вестника вашего отпуска, эль сер игното, с ритуалом оскуро, размахивать эль коразоном де уна аберрасион в центре."
+				""
+				"&6\"Десять свидадо, одинокий дебилитало, и ты намереваешься леварло в Вааз для нападения на вечность. Судьба лос-рейнос - это твои люди.\" &eДиджо С'келлак."
+				""
+				"&8Испанский"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "eldritch_end:textures/icon/faceless_head.png"
+				}
+			}
+			id: "69574BA63A9F05E8"
+			rewards: [
+				{
+					count: 5
+					id: "1F536D989D554373"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "12A95E19A6DDC894"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "21B6E7DC9CD2B786"
+					table_id: 8008058263494883425L
+					title: "Трансмогрификация «Прикосновение Бездны»"
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [{
+				entity: "eldritch_end:the_faceless"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "eldritch_end:textures/icon/faceless_head.png"
+					}
+				}
+				id: "1FC4C638A5DF2AC0"
+				title: "&9Призовите Безликого и сразитесь с ним"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &9&lБезликий"
+			x: -4.758333333333333d
+			y: 15.607142857142861d
+		}
+		{
+			dependencies: ["245E77F81FB78B58"]
+			description: [
+				"&eРекомендуемый уровень: 50"
+				""
+				"&7Маг, лидер Проклятия, является одним из ключей Бездны к проникновению в Верхний мир. Он не развращен, но руководствуется своими интересами и заключил соглашение с пустотой."
+				""
+				"&7Он могущественный маг, его барьер может быть слабым для определенных элементов, но чары «Кара» также помогут его сломать."
+				""
+				"&eИспользование магии или способностей привлечет внимание Хекса. Используйте Hexblade на их портале, чтобы отправиться в Стеклянный океан, и используйте призматическую жемчужину, чтобы призвать его."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&eНивел Рекомендуется: 50"
+				""
+				"&7Маг, лидер лос Хекс, — это клавы, которые помогают ему путешествовать по Верхнему миру. Но это не корромпидо, но это импульс для наших собственных интересов, и он заключил договор с отпуском."
+				""
+				"&7Es un poderoso mago, su barrera puede ser debil ante ciertos elements, pero el encantamiento Golpeo también ayudará a romperla."
+				""
+				"&eИспользуйте магию или навыки, чтобы привлечь внимание к заклинаниям. Используйте Hexblade на портале для перехода в Кристальный океан и используйте Perla Prismatica для вызова."
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "spellbladenext:item/magus_chest"
+				}
+			}
+			id: "3A8C4B633BAF1EFF"
+			rewards: [
+				{
+					count: 3
+					id: "16E3270F0CFB0F91"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "7E5B66C9E08C7507"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [
+				{
+					entity: "spellbladenext:magus"
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "spellbladenext:item/magus_head"
+						}
+					}
+					id: "0B213F812EBAA325"
+					title: "&bПобедить архимага-мага"
+					type: "kill"
+					value: 1L
+				}
+				{
+					dimension: "spellbladenext:glassocean"
+					icon: "archon:water_essence"
+					id: "781DD5C7F6F464F1"
+					title: "&bПосетите Стеклянный океан"
+					type: "dimension"
+				}
+			]
+			title: "&f &bМаг, Архимаг"
+			x: -13.18690476190477d
+			y: 12.714285714285708d
+		}
+		{
+			dependencies: ["3A8C4B633BAF1EFF"]
+			description: [
+				"&6\"Чтобы вызвать последнего вестника, вам придется пройти через их собственную темную магию. Вам следует сделать оружие, рожденное истинной порчей, Прилив Ужаса, чтобы свести себя с ума и привлечь темные мысли из пустоты, Всевидящие Оки; для ритуала нам понадобится 4 из них."
+				""
+				"&6Пока ты это делаешь, я получу больше информации о ритуале. Только будьте осторожны, не впадите в безумие, ведь пути назад нет." &e&oС'келлак сказал"
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&6\"Чтобы призвать к последнему возвещению, стремитесь использовать свои собственные магические тени. Дебериас forjar un Arma Nacida de la Verdadera Corrupción, La Dreadtide, para enloquecer y Atraer los pensamientos más oscuros del vacío, los Ojos Omniscientes; necesitaremos 4 de ellos для ритуала."
+				""
+				"&6Когда это произошло, вы больше всего знакомы с ритуалом. Solo ten cuidado, no caigas en la locura, ya que no hay vuelta atrás.» &e&oДиджо С'келлак."
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_complete: true
+			icon: "eldritch_end:ominous_eye"
+			id: "0A5F7ABD54251511"
+			rewards: [{
+				id: "50729E9131DFED4A"
+				item: "prominent:molten_remnant"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [
+				{
+					id: "0EA07F48C91B6FBF"
+					item: "eldritch_end:ominous_eye"
+					title: "&eДобудьте 4 зловещих глаза у Всевидящих очей."
+					type: "item"
+				}
+				{
+					id: "43FE16B7924AD804"
+					item: {
+						Count: 1
+						id: "simplyswords:dreadtide"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&eПуть к коррупции: Всевидящие глаза"
+			x: -9.970068027210893d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"0A5F7ABD54251511"
+				"734EDDD8FFBE8BC9"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&6"Я нашел одну из потерянных страниц Некрономикона, это должно помочь тебе в ритуале." &e&oС'келлак сказал"
+				"{image:eldritch_end:textures/pages/ritual.png ширина:250 высота:175 выравнивание:1}"
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&6\"Он встретил потерянные страницы Некрономикона, и это помогло провести ритуал." &e&oДиджо С'келлак."
+				"{image:eldritch_end:textures/pages/ritual.png ширина:250 высота:175 выравнивание:1}"
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_complete: true
+			icon: "eldritch_end:eldritch_pedestal"
+			id: "7CD3D2757242817B"
+			rewards: [{
+				id: "5ADEB6806C96F673"
+				item: "prominent:molten_remnant"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [
+				{
+					id: "1415FEE0A0DB5355"
+					item: "eldritch_end:eldritch_pedestal"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "49221E02C7030B22"
+					item: "eldritch_end:abysmal_pedestal"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "184864F46C22A6B7"
+					item: "minecraft:black_candle"
+					type: "item"
+				}
+			]
+			title: "&eПуть к порче: Ритуал проклятия"
+			x: -8.470068027210893d
+			y: 15.0d
+		}
+		{
+			dependencies: ["69574BA63A9F05E8"]
+			description: [
+				"&7Безликий был схвачен и заперт внутри Вааза, допросил его С'келлак."
+				""
+				"&9\"C' mgepmgah, llll h', c'den ephaiagl ot e'enhe, ymg' ahorna mgah ahf''s nog, ymg' ahorna mgah uh'eog ph'nlui turor" &e&oБезликий сказал на неизвестном языке"
+				""
+				"&6\"Дитя мое, если то, что здесь написано, правда, то наша война только началась.\" &e&oСказал обеспокоенный С'келлак."
+				""
+				"&8&oГлубоко внутри разлом закрывается и открывается темный портал."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&7Эль Игното был захвачен и атакован в Ваазе, Скеллак допросил его."
+				""
+				"&9\"C' mgepmgah, llll h', c'den ephaiagl ot e'enhe, ymg' ahorna mgah ahf''s nog, ymg' ahorna mgah uh'eog ph'nlui turor" &e&oDijo el Ignoto, en una langua desconocida."
+				""
+				"&6\"Мой мальчик, если ты знаешь, что это cierto, значит, мы будем готовы к войне.' &e&oДиджо С'келлак, озабоченный."
+				""
+				"&8&oEn lo profundo del End, la grieta se cierra, и un port oscuro se abre."
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "minecraft:writable_book"
+			id: "04AF2E026BB918AE"
+			rewards: [
+				{
+					id: "6E74EE6FA0B3D926"
+					item: "prominent_ost:music_disc_convergence"
+					type: "item"
+				}
+				{
+					advancement: "prominent:end_of_voids_invasion"
+					auto: "enabled"
+					criterion: ""
+					id: "085A183D10962F5D"
+					type: "advancement"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&8[Нажмите, чтобы прочитать историю]"
+			tasks: [{
+				id: "6CD2D01CFB2304DD"
+				title: "Продолжать"
+				type: "checkmark"
+			}]
+			title: "&eВторжение заканчивается"
+			x: -3.008333333333347d
+			y: 15.678571428571402d
+		}
+		{
+			dependencies: ["7CBAFED315D614C3"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&eРекомендуемый уровень: 10"
+				"&cЛучше подходит для ближнего боя."
+				""
+				"&7Найденный в Пустоте, он был проклят тем, кого он считал своими союзниками. Его королевство было осаждено и затоплено лавовым морем, и король мог только беспомощно наблюдать, как его разум и тело медленно увядали."
+				""
+				"&7Теперь, воскрешенный неведомой силой, некогда король может думать только о мести."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&eНивель Рекомендуем: 10"
+				"&cРекомендуется для ближнего боя."
+				""
+				"&7Encontrado en el Nether, fue maldecido por quienes pensaba que Eran Sus aliados. Su reino fue sitiado и cayó bajo el mar de lava, и el Rey одиноко может наблюдать за импотентом в течение нескольких минут в своем уме и в cuerpo se desmoronaban lentamente."
+				""
+				"&7Ahora resucitado por una fuerza desconocida, el que fue una vez rey only, puede en vengarse."
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "5B31D4D4029F1891"
+			rewards: [
+				{
+					id: "79B0D3F4FFF9781D"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "46825316B1A4F7BC"
+					item: "things:hardening_catalyst"
+					type: "item"
+				}
+				{
+					id: "295AB7155070AA62"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							lottery_id: "prominent:mariums_weaponry_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [{
+				entity: "soulsweapons:accursed_lord_boss"
+				icon: "soulsweapons:withered_demon_heart"
+				id: "0F20389F505FF2D8"
+				title: "&cПобедить разлагающегося короля"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &cРазлагающийся король"
+			x: -11.0d
+			y: -1.5d
+		}
+		{
+			description: [
+				"&eУ боссов кампании есть свой уровень, как и у вас, как показано в верхней части вашего инвентаря."
+				""
+				"&cЭто означает, что если ваш уровень недостаточно высок, вы не нанесете достаточно урона, чтобы убить их."
+				""
+				"&7В общей сложности вы нанесете на &c10% урона меньше за разницу в уровнях&7. Это означает, что если ваш уровень 45, а уровень босса 50, вы нанесете только 50% от общего урона, который вы должны нанести."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "214E47AB3004E7D3"
+			rewards: [{
+				auto: "enabled"
+				icon: "ftbquests:book"
+				id: "73B06E8111436D07"
+				title: "&eРазблокировать главу I"
+				type: "custom"
+			}]
+			shape: "hexagon"
+			subtitle: "&8[Нажмите, чтобы прочитать информацию]"
+			tasks: [{
+				id: "3A4B95414CAC2233"
+				title: "Хорошо, я понял!"
+				type: "checkmark"
+			}]
+			title: "&cВажная информация: &eУровни боссов"
+			x: -12.234693877551024d
+			y: -4.803571428571431d
+		}
+		{
+			dependencies: [
+				"49C9DC2F3D131A14"
+				"5B31D4D4029F1891"
+			]
+			dependency_requirement: "one_completed"
+			description: ["&eВстретьтесь со С'келлаком в Ваазе, чтобы обсудить события после Падших Королей."]
+			hide_until_deps_complete: true
+			icon: "prominent:skellak_spawn_egg"
+			id: "7907D42E7950D773"
+			rewards: [{
+				advancement: "prominent:level_10"
+				auto: "no_toast"
+				criterion: ""
+				icon: "prominent:knowledge_scroll"
+				id: "5E6DFE7BBF431E38"
+				title: "&eРазблокировать уровень 11-50"
+				type: "advancement"
+			}]
+			subtitle: "&8[Нажмите, чтобы прочитать больше]"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:item/flameborn_stone"
+					}
+				}
+				id: "1A9CFBDF10D14168"
+				title: "Используйте Камень Огнерожденного и найдите С'келлака."
+				type: "custom"
+			}]
+			title: "&eТревожное воссоединение"
+			x: -12.222789115646236d
+			y: -0.1964285714285623d
+		}
+		{
+			dependencies: ["7907D42E7950D773"]
+			description: [
+				"&o&7С'келлак обнаружил источник дисбаланса внутри миров. Все измерения теперь несут на себе отпечаток ужасного присутствия пустоты."
+				""
+				"&o&7Однажды безмятежные существа были превращены в мощные аберрации из-за его развращающего прикосновения. Судьба королевств зависит от тебя."
+				""
+				"&8Английский"
+				""
+				""
+				"{@pagebreak}"
+				"&o&7С'келлак описывает место нарушения равновесия на земле. Todas las Dimensiones ahora llevan la mancha de la horrenda presencia del Vacío."
+				""
+				"&o&7Las criaturas que antes eran serenas han Sido retorcidas en Poderosas Aberraciones Por Su Toque Corror. Судьба лос-Рейнос descansa sobre ti."
+				""
+				"&8Испанский"
+			]
+			hide_until_deps_complete: true
+			icon: "ftbquests:book"
+			id: "7023C0EC0A4686E2"
+			shape: "diamond"
+			size: 1.25d
+			subtitle: "&8[Нажмите, чтобы прочитать больше]"
+			tasks: [{
+				id: "74DFFCA773E3AF47"
+				title: "Продолжать"
+				type: "checkmark"
+			}]
+			title: "&6&lГлава I: &eВторжение Бездны"
+			x: -12.225170068027204d
+			y: 0.9880952380952479d
+		}
+		{
+			dependencies: ["63A18694A9470D66"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&7Этот дар, освещенный силой С'келлака, означает одновременно триумф героя и залог дальнейшей защиты королевств."
+				""
+				"&8Английский"
+				""
+				"{@pagebreak}"
+				"&7Эсте царственное, освещенное силой С'келлака, символизирующее триумф героя и обещание продолжения защиты королевств."
+				""
+				"&8Испанский"
+			]
+			disable_toast: true
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "prominent:molten_core"
+			id: "45437B8E9AEEF2E5"
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "&8[Нажмите, чтобы прочитать показания]"
+			tasks: [{
+				id: "40A7C0F467FA6D01"
+				item: "prominent:molten_core"
+				type: "item"
+			}]
+			title: "&eОгненное ядро"
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3A8C4B633BAF1EFF"]
+			description: [
+				"&7Вы слышали, что примерно одна из каждых 125 аберраций мутирует в той или иной степени. Шансы невелики, но, возможно, это может быть еще одним методом получения Всемогущего Глаза."
+				""
+				"ОСТОРОЖНЫЙ! Это повторяемый квест! Вы сможете повторять этот квест столько раз, сколько захотите!"
+			]
+			hide_until_deps_complete: true
+			icon: "eldritch_end:aberration_spawn_egg"
+			id: "734EDDD8FFBE8BC9"
+			rewards: [
+				{
+					id: "75B1DFBED2F09A2F"
+					item: "eldritch_end:ominous_eye"
+					type: "item"
+				}
+				{
+					id: "16BCCE18B98B0D5C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "&8[Нажмите, чтобы прочитать историю и указания]"
+			tasks: [
+				{
+					entity: "eldritch_end:aberration"
+					icon: "eldritch_end:aberration_spawn_egg"
+					id: "35AF671A9BE7DA4E"
+					title: "&eУничтожить аберрации"
+					type: "kill"
+					value: 125L
+				}
+				{
+					biome: "eldritch_end:primordial_abyss"
+					icon: "eldritch_end:aberration_limb"
+					id: "55CE199477957984"
+					optional_task: true
+					title: "Посетите Первозданную Бездну и сразитесь с Аберрациями."
+					type: "biome"
+				}
+			]
+			title: "&eЭтим Глазам тоже придется поступить..."
+			x: -11.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["6EEFBD329C02E34A"]
+			description: ["&7Сброс дерева навыков Артефакта можно выполнить с помощью Изначального Свитка, аналогичного Свитку Знаний. Вам нужно будет купить этот предмет у самого &6S'kellak&7, используя трофей Cinderstone."]
+			id: "70718BBE282CD31E"
+			rewards: [{
+				id: "3907E20CB6E46FB3"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "&8[Нажмите, чтобы прочитать показания]"
+			tasks: [{
+				consume_items: false
+				icon: "prominent:primordial_scroll"
+				id: "6A356B39F61C978E"
+				item: "prominent:primordial_scroll"
+				only_from_crafting: false
+				type: "item"
+			}]
+			title: "&eСброс знаний об артефактах"
+			x: -1.5d
+			y: 9.5d
+		}
+	]
+	title: "Вторжение Бездны"
+}

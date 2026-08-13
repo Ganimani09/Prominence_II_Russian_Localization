@@ -1,0 +1,373 @@
+{
+	autofocus_id: "31388834855FB88E"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "reforging"
+	group: "5EA21B61C2E147CB"
+	icon: {
+		Count: 1
+		id: "ftbquests:custom_icon"
+		tag: {
+			Icon: "tiered:textures/gui/reforge_tab_icon.png"
+		}
+	}
+	id: "7501A35FAE3E34FE"
+	images: [
+		{
+			height: 2.0d
+			image: "tiered:textures/gui/reforge_tab_icon.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/common.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: -4.638218923957993E-4d
+			y: 3.2397959183673493d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/uncommon.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/rare.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: -4.638218923957993E-4d
+			y: 3.790816326530596d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/uncommon.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 2.5301484230055564d
+			y: 3.2193877551020336d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/rare.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/legendary.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 2.509740259740255d
+			y: 4.096938775510203d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/epic.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 2.509740259740255d
+			y: 3.79081632653061d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/rare.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 4.99953617810759d
+			y: 3.2193877551020407d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/epic.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 4.99953617810759d
+			y: 3.5051020408163254d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/legendary.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 5.019944341372899d
+			y: 3.79081632653061d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/mythic.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 5.019944341372899d
+			y: 4.0969387755102105d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/epic.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: -4.6382189241001015E-4d
+			y: 4.079846938775518d
+		}
+		{
+			dependency: "014ABD8E6E102E16"
+			height: 1.0d
+			image: "minecraft:block/fire_1"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.027597402597387d
+			y: -0.7033163265306115d
+		}
+		{
+			height: 1.0d
+			image: "ftblibrary:icons/blank"
+			rotation: 0.0d
+			width: 0.1d
+			x: 13.5d
+			y: 19.5d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7При создании или получении инструментов, доспехов или оружия вы заметите, что у них есть качество."
+				""
+				"&7Качества варьируются от:"
+				"&8- &fОбщий"
+				"&8- &2Необычный"
+				"&8- &3Редкий"
+				"&8- &dЭпик"
+				"&8- &6Легендарный"
+				"&8- &cМифический"
+				""
+				"{@pagebreak}"
+				""
+				"&6Reforging&7 — это важная часть вашего собственного прогресса, поскольку она позволяет изменить редкость вашего предмета."
+				""
+				"&7Для этого вы можете найти вкладку &eReforging&7 в &eAnvil&7. Вам потребуется:"
+				""
+				"&8- &eБазовый материал &8 (левый слот)"
+				"&8- &eПредмет для перековки &8(средний слот)"
+				"&8- &eМатериал перековки &8(правый слот)"
+				""
+				""
+				"{@pagebreak}"
+				""
+				"&e&lБазовый материал &r&8(левый слот)"
+				""
+				"&7Базовый материал напрямую связан с предметом, который вы хотите перековать. Например, для &eHoly Wand&7 в качестве основного материала потребуется &eGold Ingot&7. Вы можете увидеть необходимые материалы, наведя курсор на кнопку перековки после помещения предмета в средний слот."
+				""
+				""
+				"{@pagebreak}"
+				""
+				"&e&lБазовый элемент &r&8(средний слот)"
+				""
+				"&7Базовый предмет — это предмет, редкость которого вы хотите изменить. Не все предметы можно перековывать, только инструменты, оружие и доспехи."
+				""
+				""
+				"{@pagebreak}"
+				""
+				"&e&lПерековать материал"
+				""
+				"&7От этого материала зависит, до какого качества будет перекован ваш предмет. Существует 3 уровня материалов, которые вы сможете увидеть в следующих квестах этой цепочки квестов."
+				""
+				""
+				"{@pagebreak}"
+				""
+				"&a&lПовышение ваших шансов"
+				""
+				"&7Дело не только в шлифовке! Вы можете &eувеличить шансы на более высокие качества&7 с помощью &aУдачи&7! Предметы, которые пассивно приносят удачу, зелья удачи, безделушки, вино — получите все!"
+			]
+			id: "3C95FD1F14D109CF"
+			shape: "hexagon"
+			subtitle: "&8[Нажмите, чтобы прочитать инструкции]"
+			tasks: [{
+				id: "71FAC91280FBBF9C"
+				item: "minecraft:anvil"
+				title: "Создайте наковальню"
+				type: "item"
+			}]
+			title: "&eЧто такое перековка?"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C95FD1F14D109CF"]
+			description: [
+				""
+				"&7&nКусок известняка&r&7 — это первый уровень материалов для перековки."
+				""
+				"&7Находится в &aOverworld&7, его можно получить путем &eсоздания&7 4x &fБлоков известняка&r&8 (для 4 частей)&7 или 4x &fБлока диорита&r &8 (для 4 частей)"
+				""
+				"&7Он может перековывать следующие качества:"
+				"&8- &fОбщий"
+				"&8- &2Необычный"
+				"&8- &3Редкий"
+				"&8- &dЭпик"
+			]
+			id: "4D3F0D8217067D24"
+			shape: "diamond"
+			subtitle: "&8[Нажмите, чтобы прочитать инструкции]"
+			tasks: [{
+				id: "4593A7256861742B"
+				item: "tiered:limestone_chunk"
+				type: "item"
+			}]
+			title: "&6&lУровень I: &fИзвестняк"
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4D3F0D8217067D24"]
+			description: [
+				""
+				"&7&nПиритовый кусок&r&7 — это второй уровень материалов для перековки."
+				""
+				"&7Находится в &cПустоте&7, его можно получить путем &eCrafting&7 с использованием 4 &6Пиритовой пыли&r&8 (за 1 часть)&7 или с помощью &eStonecutting&7 и &6Древних обломков&r&7 блока &8(за 4 штуки) &7Также это может быть &bнаселение призраками&r &7из &eGlowstone&r."
+				""
+				"&8* Пиритовую пыль можно получить, добыв пиритовую руду в Пустоте."
+				""
+				"&7Он может перековывать следующие качества:"
+				"&8- &2Необычный"
+				"&8- &3Редкий"
+				"&8- &dЭпик"
+				"&8- &6Легендарный"
+			]
+			id: "31388834855FB88E"
+			shape: "diamond"
+			subtitle: "&8[Нажмите, чтобы прочитать инструкции]"
+			tasks: [{
+				id: "23DAEBDBFD05AB7B"
+				item: "tiered:pyrite_chunk"
+				type: "item"
+			}]
+			title: "&6&lУровень II: &eПирит"
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["31388834855FB88E"]
+			description: [
+				""
+				"&7&nКусок галены&r&7 — это третий уровень и последний материал для перековки."
+				""
+				"&7Находится в &dEnd&7, его можно получить путем &eCrafting&7 с использованием 2 &3Пыль галенита&r&7 и 2 &3Плода коруса&r&8 (за 1 часть)&7."
+				"&7В качестве альтернативы вместо использования Galena Dust вы можете использовать &3End Stone&r."
+				""
+				"&8* Галеновую пыль можно найти в глубоких пещерах Верхнего мира."
+				""
+				"&7Он может перековывать следующие качества:"
+				"&8- &3Редкий"
+				"&8- &dЭпик"
+				"&8- &6Легендарный"
+				"&8- &cМифический"
+			]
+			id: "2DE7359A85169236"
+			shape: "diamond"
+			subtitle: "&8[Нажмите, чтобы прочитать инструкции]"
+			tasks: [{
+				id: "7C188E7D00623268"
+				item: "tiered:galena_chunk"
+				type: "item"
+			}]
+			title: "&6&lУровень III: &3Галена"
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2DE7359A85169236"]
+			description: ["&eСто мифических предметов... Вы действительно стали мастером перековки."]
+			hide_until_deps_visible: true
+			id: "014ABD8E6E102E16"
+			invisible: true
+			rewards: [
+				{
+					id: "3F13487D35D42A30"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "127869B7CFFDBE8F"
+					item: "prominent:xmog_molten_sword"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "&6Вечный вызов"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "tiered:textures/gui/anvil_tab_icon.png"
+					}
+				}
+				id: "14E96A8846C480E8"
+				stat: "prominent:mythic_reforges"
+				title: "&eСтаньте мифическим кузнецом"
+				type: "stat"
+				value: 100
+			}]
+			title: "&cМифический кузнец"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"014ABD8E6E102E16"
+				"3C95FD1F14D109CF"
+				"31388834855FB88E"
+				"2DE7359A85169236"
+				"4D3F0D8217067D24"
+			]
+			description: ["&8Вы стали очень известным кузнецом. Что вы собираетесь делать с этими знаниями?"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "the_bumblezone:item/essence/knowing"
+				}
+			}
+			id: "658C9A0DDEC15431"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "the_bumblezone:item/essence/knowing"
+					}
+				}
+				id: "79653CF8DF5D7969"
+				title: "&dЧасть вечного знания"
+				type: "custom"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "&8Тайные знания"
+			tasks: [{
+				id: "57A269372AAD28C6"
+				title: "Я получил Знания."
+				type: "checkmark"
+			}]
+			title: "&dВечное знание: &eКузнечное дело"
+			x: -9.0d
+			y: -16.5d
+		}
+	]
+	title: "&eПерековка"
+}

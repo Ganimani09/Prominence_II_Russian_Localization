@@ -1,0 +1,7 @@
+{
+  "enchantment.shield_overhaul.vigor": "Энергия",
+  "enchantment.shield_overhaul.vigor.desc": "Удар щитом наносит дополнительный отброс, зависящий от уровня зачарования.",
+  "effect.shield_overhaul.stun": "Ошеломленный",
+  "effect.shield_overhaul.stun_immunity": "Оглушающий иммунитет",
+  "effect.shield_overhaul.stun.description": "Цель не может двигаться, использовать предметы или атаковать."
+}

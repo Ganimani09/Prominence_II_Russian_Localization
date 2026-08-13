@@ -1,0 +1,15 @@
+{
+  "blur.midnightconfig.title": "Настройки размытия",
+  "blur.midnightconfig.category.style": "Стиль",
+  "blur.midnightconfig.category.screens": "Экран",
+  "blur.midnightconfig.blurExclusions": "Исключения для размытия",
+  "blur.midnightconfig.fadeTimeMillis": "Время затухания (в миллисекундах)",
+  "blur.midnightconfig.fadeOutTimeMillis": "Время затухания (выход) в миллисекундах",
+  "blur.midnightconfig.ease": "Анимация сглаживания",
+  "blur.midnightconfig.radius": "Радиус",
+  "blur.midnightconfig.gradientStart": "Цвет начала градиента",
+  "blur.midnightconfig.gradientEnd": "Цвет конца градиента",
+  "blur.midnightconfig.gradientStartAlpha": "Альфа-канал начала градиента",
+  "blur.midnightconfig.gradientEndAlpha": "Альфа-канал конца градиента",
+  "blur.midnightconfig.showScreenTitle": "Показывать заголовок экрана"
+}

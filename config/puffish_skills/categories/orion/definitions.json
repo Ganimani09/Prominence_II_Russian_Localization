@@ -1,0 +1,311 @@
+{
+  "oriondamage": {
+    "size": 0.66,
+    "title": "§f凌 §9+3% §7Урон, нанесенный §5Орионом",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/circle_selected.png",
+        "available": "prominent_talents:textures/frames/circle.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominent:textures/icon/talent_tree/artifacts/orion/icon_1.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominent:artifact_damage",
+          "value": 0.03,
+          "operation": "addition"
+        }
+      }
+    ],
+    "editor-color": "#ff00a6",
+    "metadata": {
+      "icon": "vt5q3v2tr9v4ow8e"
+    }
+  },
+  "drawspeed": {
+    "size": 0.66,
+    "title": "§f凌 §2+3% §7Скорость рисования",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/circle_selected.png",
+        "available": "prominent_talents:textures/frames/circle.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominent:textures/icon/talent_tree/artifacts/orion/icon_2.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ranged_weapon:haste",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "editor-color": "#ff00a6",
+    "metadata": {
+      "icon": "uwp9malwyq3p52ds"
+    }
+  },
+  "pledge+algjebbah": {
+    "title": "§dОбещание: §eАльгджеббах",
+    "description": "§7Посвятите силу §5Ориона §7 звезде Альгджебба, даруя ее защитный дар.\n \n§fꬁ§2 +20 §7Сопротивление коррупции\n \n§f鹿 §eПодарок Альджеббы\n§7Исцелите себя на 5% от вашего максимального здоровья, когда вы используете способность из любой книги заклинаний стрельбы из лука.",
+    "size": 1.5,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominent:textures/item/artifacts/orion/star_s4.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "eldritch_end:corruption_resistance",
+          "value": 20,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominent:artifact_phase",
+          "value": 1,
+          "operation": "addition"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "n241yslto644cv8k"
+    }
+  },
+  "pledge+mintaka": {
+    "title": "§dОбещание: §bМинтаке",
+    "description": "§7Посвятите силу §5Ориона §7 звезде Минтака, одарив ее замороженным даром.\n \n§f勒§b +10 §7Морозная сила\n \n§f鹿 §bПодарок Минтаки\n§7Увеличьте урон, наносимый вашими способностями, из книги заклинаний §bMintaka's Fright§7.",
+    "size": 1.5,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominent:textures/item/artifacts/orion/star_s4.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:frost",
+          "value": 10,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominent:artifact_phase",
+          "value": 2,
+          "operation": "addition"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "n241yslto644cv8k"
+    }
+  },
+  "pledge+alnilam": {
+    "title": "§dОбещание: §cAlnilam",
+    "description": "§7Посвятите силу §5Ориона §7 звезде Альнилам, одарив ее смертельным даром.\n \n§f凌§2 +5 §7Урон дальнего боя\n§f凌§2 +10% §7Скорость рисования\n \n§f鹿 §cДар Алнилама\n§7Увеличьте урон, наносимый вашими способностями, из книги заклинаний §cВзгляд Алнилама§7.",
+    "size": 1.5,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominent:textures/item/artifacts/orion/star_s4.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ranged_weapon:haste",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ranged_weapon:damage",
+          "value": 5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominent:artifact_phase",
+          "value": 3,
+          "operation": "addition"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "n241yslto644cv8k"
+    }
+  },
+  "pledge+alnitak": {
+    "title": "§dОбещание: §6Alnitak",
+    "description": "§7Посвятите силу §5Ориона §7 звезде Альнитак, одарив ее горящим даром.\n \n§f縷§6 +10 §7Огневая мощь\n \n§f鹿 §6Дар Альнитака\n§7Увеличьте урон, наносимый вашими способностями, из книги заклинаний §6Мощь Альнитака§7.",
+    "size": 1.5,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominent:textures/item/artifacts/orion/star_s4.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:fire",
+          "value": 10,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominent:artifact_phase",
+          "value": 4,
+          "operation": "addition"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "n241yslto644cv8k"
+    }
+  },
+  "nebula-horsehead": {
+    "title": "§f鹿 §cМощь туманности Конская Голова",
+    "description": "§5Орион §7и ваши способности лука наносят больше урона, когда вы верхом на мифическом скакуне «Лошадь» или «Кошмар».\n \n§f凌 §2+20% §7Урон дальнего боя, когда он верхом",
+    "size": 1,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominent:textures/item/artifacts/orion/star_s1.png"
+      }
+    },
+    "rewards": [],
+    "metadata": {
+      "icon": "ym2jddo77nhmeb1n"
+    }
+  },
+  "nebula-orion": {
+    "title": "§f鹿 §dСила туманности Ориона",
+    "description": "§7Ваша связь с §5Орионом §7 усиливается, благодаря чему выпущенные стрелы становятся быстрее в обмен на более медленную скорость вытягивания.\n \n§f凌 §2+5% §7Скорость стрелки\n§f凌 §2-10% §7Скорость рисования",
+    "size": 1,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominent:textures/item/artifacts/orion/star_s1.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "zenith_attributes:arrow_velocity",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ranged_weapon:haste",
+          "value": -0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "metadata": {
+      "icon": "we3zt8lq8rng3p2h"
+    }
+  },
+  "nebula-casper": {
+    "title": "§f鹿 §dКаспер, дружелюбный призрак",
+    "description": "§7Пассивку Focus Zone теперь также можно применять при использовании следующих способностей с §5Orion§7:\n \n§7- §bХрустальная стрела §8(Испуг Минтаки)\n§7- §cУдушающий газ §8(Взгляд Алнилама)\n§7- §6Закрепите §8(Мощь Альнитака)§7\n \n§cТребуемый талант: §7Фокус-зона",
+    "size": 1,
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominent:textures/item/artifacts/orion/star_s1.png"
+      }
+    },
+    "rewards": [],
+    "metadata": {
+      "icon": "we3zt8lq8rng3p2h"
+    }
+  }
+}

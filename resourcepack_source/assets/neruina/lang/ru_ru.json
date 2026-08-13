@@ -1,0 +1,5 @@
+{
+  "commands.neruina.report.test.fail": "Авторепортер: провал",
+  "commands.neruina.report.test.pass": "Авто Репортер: Пройти",
+  "commands.neruina.id.item_stack.not_errored": "Стек элементов, хранящийся в %s [%s], не содержит ошибок."
+}

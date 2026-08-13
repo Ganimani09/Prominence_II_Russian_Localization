@@ -1,0 +1,22 @@
+{
+  "sdrp.logo": "Пакет логотипов",
+  "sdrp.mainmenu": "Главное меню",
+  "sdrp.overworld.in": "В обычном мире",
+  "sdrp.overworld": "Внешний мир",
+  "sdrp.the_nether.in": "В Пустоте",
+  "sdrp.the_nether": "Пустота",
+  "sdrp.the_end.in": "В конце концов",
+  "sdrp.the_end": "Конец",
+  "sdrp.compact_world.in": "В компактном мире",
+  "sdrp.compact_world": "Компактный мир",
+  "sdrp.dungeon.in": "В мире подземелий",
+  "sdrp.dungeon": "Мир Подземелий",
+  "sdrp.spatial_storage.in": "В пространственном хранилище",
+  "sdrp.spatial_storage": "Пространственное хранение",
+  "sdrp.otherside.in": "В Другой Стороне",
+  "sdrp.otherside": "Другая сторона",
+  "sdrp.paradise_lost.in": "В потерянном раю",
+  "sdrp.paradise_lost": "Потерянный рай",
+  "sdrp.mining": "Горное измерение",
+  "sdrp.mining.in": "В горном измерении"
+}

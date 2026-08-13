@@ -1,0 +1,7 @@
+{
+  "reactive_music.title": "Реактивная музыка",
+  "reactive_music.config.category.general": "Общий",
+  "reactive_music.config.category.debug": "Отлаживать",
+  "reactive_music.config.option.music_delay": "Музыкальная задержка",
+  "reactive_music.config.option.debug_mode_enabled": "Режим отладки включен"
+}

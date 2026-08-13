@@ -1,0 +1,9 @@
+{
+  "attribute.name.ranged_weapon.damage": "Урон дальнего боя",
+  "attribute.name.ranged_weapon.haste": "Скорость рисования",
+  "attribute.name.ranged_weapon.pull_time": "сек. Время вытягивания",
+  "item.modifiers.both_hands": "Когда проводится:",
+  "effect.ranged_weapon.damage": "Влияние",
+  "effect.ranged_weapon.haste": "Быстрый огонь",
+  "item.ranged_weapon.pull_time": "%1$s сек. Время извлечения"
+}

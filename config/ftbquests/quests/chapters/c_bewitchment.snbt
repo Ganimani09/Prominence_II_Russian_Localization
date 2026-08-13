@@ -1,0 +1,2030 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "c_bewitchment"
+	group: "244F516C4853FD2F"
+	icon: "enchanted:broom"
+	id: "32706AAC8420562C"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [""]
+			id: "5B558DB5BB091F2C"
+			rewards: [{
+				id: "75088B7167B9EB65"
+				type: "xp"
+				xp: 3
+			}]
+			subtitle: "Колдовство, магия и многое другое"
+			tasks: [
+				{
+					id: "705D52A6E5A9E57E"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "enchanted:herbology"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "143CA94353FC1979"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "enchanted:getting_started"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "482D0EF651A5CED7"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "enchanted:brewing"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4503454C1E2F382B"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "enchanted:extraction"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "422CE04F182B4F71"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "enchanted:circle_magic"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Первые шаги ведьмы"
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B558DB5BB091F2C"]
+			description: ["&7Все семена можно получить, разламывая траву мотыгой."]
+			icon: "enchanted:blood_poppy"
+			id: "7B9DEDD5472F5240"
+			rewards: [{
+				id: "651575BAA35093B3"
+				type: "xp"
+				xp: 3
+			}]
+			subtitle: "Травничество: их мутация и смешивание — основная особенность Enchanted:Witchcraft."
+			tasks: [{
+				id: "589BBF09A4FADEE1"
+				type: "checkmark"
+			}]
+			title: "Цветы"
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B9DEDD5472F5240"]
+			id: "7953668FC30DDF15"
+			rewards: [
+				{
+					count: 12
+					id: "3C99B9851A5D7B00"
+					item: "enchanted:mutandis"
+					type: "item"
+				}
+				{
+					id: "7A47AC8EFE3939AA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Мутандис — это мутаген, используемый для мутации растений в другие виды, которые вы обычно не можете получить. Использование этого вещества на небольшом растении, таком как трава, саженцы и цветы, превратит его в другое."
+			tasks: [{
+				id: "044A383CDD4FD1C4"
+				item: "enchanted:mutandis"
+				type: "item"
+			}]
+			x: -10.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7953668FC30DDF15"]
+			id: "47188F51BCACC1BF"
+			rewards: [
+				{
+					count: 8
+					id: "4761ACD37FD5619A"
+					item: "enchanted:mutandis_extremis"
+					type: "item"
+				}
+				{
+					id: "7C6C537832926494"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4388E45CAD017CA8"
+					item: "enchanted:alder_sapling"
+					type: "item"
+				}
+				{
+					id: "262720F48F37D6C7"
+					item: "enchanted:hawthorn_sapling"
+					type: "item"
+				}
+				{
+					id: "1764C9066249E363"
+					item: "enchanted:rowan_sapling"
+					type: "item"
+				}
+			]
+			subtitle: "Мутандис Экстремис, улучшенная форма мутандиса, способна мутировать многостадийные растения, такие как кактус, сахарный тростник и пшеница. Кроме того, он может делать все, что могут делать обычные мутандис."
+			tasks: [{
+				id: "49A421C71F872205"
+				item: "enchanted:mutandis_extremis"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7953668FC30DDF15"]
+			description: [
+				"&7Считается, что это дерево одновременно приносит несчастья и отталкивает негатив."
+				""
+				"Приобретение:"
+				"&7Мутация из мелких растений"
+			]
+			id: "3B5BECDABF168BA6"
+			rewards: [{
+				id: "267B3A1953B6F86A"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Ольха из рода Alnus — это однодомные деревья, произрастающие по всей северной температурной зоне. Считается, что при срезании она кровоточит, поскольку белая древесина может покраснеть."
+			tasks: [{
+				id: "42D9A73AF29CFC74"
+				item: "enchanted:alder_sapling"
+				type: "item"
+			}]
+			title: "Ольха"
+			x: -13.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7953668FC30DDF15"]
+			description: [
+				"&7Во избежание разрушения следует собирать ножницами."
+				""
+				"Приобретение:"
+				"&7Мутировал из мелких растений."
+			]
+			id: "0B7A3A692D34298F"
+			rewards: [{
+				id: "04AFD5AFEB442FFC"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Угольный мох из рода Такакиа — растение, обладающее очень своеобразным и уникальным защитным механизмом: оно воспламеняется при малейшем прикосновении."
+			tasks: [{
+				id: "7997B1FBC590913C"
+				item: "enchanted:ember_moss"
+				type: "item"
+			}]
+			x: -13.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7953668FC30DDF15"]
+			description: [
+				"Приобретение:"
+				"&7Мутировал из мелких растений."
+			]
+			id: "78088E0E6C70AB0D"
+			rewards: [
+				{
+					id: "490A0818EFBE147B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "50819114BE76C118"
+					item: "minecraft:torchflower_seeds"
+					type: "item"
+				}
+			]
+			subtitle: "Этот волшебный сорняк, излучающий вокруг себя свечение, действующий как факел, может выжить практически на любой поверхности, но распространяется только на траве, грязи и песке."
+			tasks: [{
+				id: "78F618CF09E921D4"
+				item: "enchanted:glint_weed"
+				type: "item"
+			}]
+			x: -13.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7953668FC30DDF15"]
+			description: [
+				"&7Помимо использования в качестве травы, боярышник известен как эффективное средство для борьбы с вампирами."
+				""
+				"Приобретение:"
+				"&7Мутировал из мелких растений."
+			]
+			id: "64CE422A3FB3E4C7"
+			rewards: [
+				{
+					id: "6DFA2EA4ED2A59F1"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4343D3D6EBD86CFB"
+					item: "artifacts:vampiric_glove"
+					type: "item"
+				}
+			]
+			subtitle: "Этот вид боярышника, обычно называемый боярышником, произрастает в северном полушарии и известен как дерево чистоты."
+			tasks: [{
+				id: "6C823A185E0710F4"
+				item: "enchanted:hawthorn_sapling"
+				type: "item"
+			}]
+			title: "Дерево боярышника"
+			x: -13.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7953668FC30DDF15"]
+			description: [
+				"&7Магическая сила рябины редко сравнима с другими деревьями, и считается, что она защищает от злых существ."
+				""
+				"Приобретение:"
+				"&7Мутировал из мелких растений."
+			]
+			id: "24F9EC15BD6C2AFC"
+			rewards: [{
+				id: "0F5F948040B79AD9"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Рябина, или рябина, небольшое лиственное дерево, произрастающее в северном полушарии, имеет множество применений в колдовстве и оккультизме."
+			tasks: [{
+				id: "45CEC951C13EA80B"
+				item: "enchanted:rowan_sapling"
+				type: "item"
+			}]
+			title: "Рябина"
+			x: -12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7953668FC30DDF15"]
+			description: [
+				"&7Следует собирать ножницами, чтобы сохранить целостность."
+				""
+				"Приобретение:"
+				"&7Мутировал из мелких растений."
+			]
+			id: "15688C158805AD1F"
+			rewards: [{
+				id: "0121EB9F9DFFA03D"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Эпифитное цветущее растение, похожее на мох или лишайник, растущее на деревьях в тропическом или субтропическом климате. Испанский мох часто используется при создании кукол."
+			tasks: [{
+				id: "1E960FCE2F8D4248"
+				item: "enchanted:spanish_moss"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7B9DEDD5472F5240"]
+			description: [
+				"&7Известно, что листва и ягоды этого растения чрезвычайно токсичны для человека, и с ними следует обращаться осторожно."
+				""
+				"Приобретение:"
+				"&7Известно, что его сбрасывает Высокая Трава."
+			]
+			id: "407EE1D1BD1B2BB0"
+			rewards: [{
+				id: "4F252258F105F64D"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Атропа Белладонна, широко известная как смертельный паслен, является ядовитым представителем семейства пасленовых."
+			tasks: [{
+				id: "6DA16BB9D8B57784"
+				item: "enchanted:belladonna_flower"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7B9DEDD5472F5240"]
+			description: [
+				"&7 Менее известное применение этого растения — сильное отпугивание вампиров."
+				""
+				"Приобретение:"
+				"&7Известно, что его уронила высокая трава."
+			]
+			id: "462D241038E5C828"
+			rewards: [{
+				id: "1C8FEC7C8613E71C"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Чеснок, вид луковичного цветкового растения рода Allium, наиболее известен тем, что его используют в качестве приправы во многих кухнях."
+			tasks: [{
+				id: "68C253ADEA629309"
+				item: "enchanted:garlic"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7B9DEDD5472F5240"]
+			description: [
+				"&7Крик этого растения может привести к травме или смерти. Чтобы снизить риск, надевайте наушники и собирайте урожай ночью."
+				""
+				"Приобретение:"
+				"&7Известно, что его сбрасывает Высокая Трава."
+			]
+			id: "5586FE7D31809086"
+			rewards: [{
+				id: "2615CE3766884E80"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Мандрагоры — группа многолетних травянистых растений с длинными корнями, напоминающими пастернак. Вы будете ненавидеть крики."
+			tasks: [{
+				id: "64AE42BE4D6BEE60"
+				item: "enchanted:mandrake_root"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7B9DEDD5472F5240"]
+			description: [
+				"&7Их смола используется для очищения, рассеивания гнева или снятия напряжения."
+				""
+				"Приобретение:"
+				"&7Известно, что его сбрасывает Высокая Трава."
+			]
+			id: "682938FA8F7A0F93"
+			rewards: [{
+				id: "2791D3D69C5E9FBA"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Снежный колокольчик, или стиракс, — это кустарник из семейства стираковых. Несмотря на название, они родом из теплого климата."
+			tasks: [{
+				id: "0706E7704BF50B87"
+				item: "enchanted:icy_needle"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7B9DEDD5472F5240"]
+			description: [
+				"&7Употребление этого растения утолит голод, но опустошит желудок."
+				""
+				"Приобретение:"
+				"&7Известно, что его сбрасывает Высокая Трава."
+			]
+			id: "01DD5096739C4677"
+			rewards: [{
+				id: "0C64C246B42D98ED"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Этот подвид артишока обыкновенного растет только в стоячей воде. В отличие от своего зеленого родственника, он не считается съедобным."
+			tasks: [{
+				id: "2B10D99EA849646E"
+				item: "enchanted:water_artichoke"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7B9DEDD5472F5240"]
+			description: [
+				"&7Корни волчьего аконита содержат значительное количество аконитина, мощного нейротоксина и кардиотоксина."
+				""
+				"Приобретение:"
+				"&7Известно, что его сбрасывает Высокая Трава."
+			]
+			id: "7BEE0527AEE2AC44"
+			rewards: [{
+				id: "7A923952D05BFF85"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Aconitum, общее название волчьего яда, относится ко многим цветковым растениям, произрастающим в горных районах северного полушария."
+			tasks: [{
+				id: "29BEC42688BEC47B"
+				item: "enchanted:wolfsbane_flower"
+				type: "item"
+			}]
+			x: -8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5B558DB5BB091F2C"]
+			description: [
+				"&7Алтарь — это важное устройство, используемое ведьмами и колдунами для сбора магической энергии окружающей их природы. Шесть алтарных блоков должны быть размещены в прямоугольнике 3x2, чтобы сформировать действительный алтарь."
+				""
+				"&7Алтарь можно улучшить, поместив на него определенные предметы, подробности о которых будут описаны ниже."
+				""
+				"&7 См. «Извлечение», чтобы узнать больше о материалах, необходимых для изготовления Алтаря."
+			]
+			id: "7B3281DC9A740D84"
+			rewards: [{
+				id: "073DDE52E4A9D5DE"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				count: 6L
+				id: "7FEA63764EB1F799"
+				item: "enchanted:altar"
+				type: "item"
+			}]
+			title: "Алтари"
+			x: -0.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7B3281DC9A740D84"]
+			description: [
+				"&7Чашу можно поставить на алтарь, чтобы увеличить мощность."
+				""
+				"Чаша: +1x мощность"
+				""
+				"Заполненная чаша: +2x к мощности."
+				""
+				"&7Чашу можно наполнить, используя суп из красного камня."
+			]
+			id: "0321B60943223211"
+			rewards: [{
+				id: "681EE296AF031D85"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4FF38B5E9654BF32"
+				item: "enchanted:chalice"
+				type: "item"
+			}]
+			title: "Улучшения Чаши"
+			x: -0.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7B3281DC9A740D84"]
+			description: [
+				"&7Черепа способны увеличивать как вместимость, так и скорость перезарядки алтаря с разной эффективностью."
+				""
+				"Скелет: +1x энергоемкость и +1x скорость перезарядки."
+				""
+				"Wither: +2x к мощности и +2x к скорости перезарядки."
+				""
+				"Игрок: +2,5 энергоемкости и +3x скорость перезарядки"
+			]
+			icon: "minecraft:skeleton_skull"
+			id: "5F98B1EBB30C263F"
+			rewards: [{
+				id: "72F0E85DBF75C4A1"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "39B70BDA8BF4A464"
+				item: "minecraft:skeleton_skull"
+				title: "Любой #c:черепа"
+				type: "item"
+			}]
+			title: "Улучшения черепа"
+			x: 1.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["7B3281DC9A740D84"]
+			description: [
+				"&7Одно улучшение из категории факел можно разместить на алтаре. Преимущества каждого улучшения в этой категории следующие:"
+				""
+				"Факел: +0,5x к скорости перезарядки"
+				""
+				"Свеча: +1x скорость перезарядки"
+				""
+				"Канделябры: +2x скорость перезарядки"
+			]
+			id: "7EB2177127EDF7B9"
+			rewards: [{
+				id: "6F49BC20DEB47E9E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "37662D05CAC46968"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:candles"
+					}
+				}
+				title: "Любые #minecraft:свечи"
+				type: "item"
+			}]
+			title: "Улучшения факела"
+			x: -2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["5B558DB5BB091F2C"]
+			description: ["&7Одним из важнейших навыков ведьмы является умение готовить варево в котлах и чайниках."]
+			icon: "enchanted:witch_cauldron"
+			id: "522A912346A57666"
+			rewards: [{
+				id: "285B413085A95B84"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "14084A191229D0C1"
+				title: "Пивоварение"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["522A912346A57666"]
+			description: [
+				"&7Чайник, похожий на ведьмин котел, представляет собой разновидность пивоваренного аппарата, используемого в основном для приготовления настоев, но может иметь и другие применения."
+				""
+				"&7Для работы чайников требуется алтарная мощность и достаточный источник тепла."
+				""
+				"&7Из-за отсутствия достаточной мощности или тепла напиток испортится, и его необходимо снять, прежде чем снова использовать чайник."
+				""
+				"&7Напиток или настой можно приготовить, наполнив чайник водой и бросив в него нужные предметы в правильном порядке. Готовое пиво можно собирать в пустые стеклянные бутылки."
+			]
+			id: "03960BA1D1F04078"
+			rewards: [
+				{
+					id: "37762A2BC570B0DE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 3
+					id: "5AC5E6FEA7A69ABA"
+					item: "enchanted:attuned_stone"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4013089B39C00FE0"
+				item: "enchanted:kettle"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["10852CA14BB38CE4"]
+			description: [
+				"&7Ведьмин котел — это улучшенный котел, используемый для создания магических веществ и напитков."
+				""
+				"&7Котел необходимо поставить над источником тепла, чтобы он закипел, и для этого может потребоваться сила алтаря."
+				""
+				"&7Если в котле недостаточно тепла или мощности, напиток станет коричневым и испортится, и его необходимо удалить."
+			]
+			id: "23C2C4580B40658E"
+			rewards: [{
+				id: "4F344BBA299C5F70"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "249AABF1BF8F8DE7"
+				item: "enchanted:witch_cauldron"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5B558DB5BB091F2C"]
+			description: ["&7Многие ресурсы, используемые в искусстве колдовства или других магических практиках, требуют извлечения магических свойств или материалов из, казалось бы, обычных предметов. В этой части подробно описаны два основных процесса; сбор и дистилляция дыма."]
+			icon: "enchanted:distillery"
+			id: "24DE04A86FFBCD7F"
+			tasks: [{
+				id: "131341E6B2C23C76"
+				title: "Добыча"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: ["&7Этот напиток можно бросить, чтобы свести с ума всех находящихся поблизости животных."]
+			id: "6DB688073F8B6A2B"
+			rewards: [{
+				id: "20A9FE2C77E61E05"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6C90A207AEDEC050"
+				item: "enchanted:brew_of_love"
+				type: "item"
+			}]
+			title: "Любовь витает в воздухе"
+			x: 7.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: ["&7Этот напиток можно бросить, и из земли в том месте, где он приземлится, вырастет ветка."]
+			id: "1CAA0EB4954DA383"
+			rewards: [{
+				id: "0F25D540D98FB94B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "45D4DDE96537E89D"
+				item: "enchanted:brew_of_sprouting"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: ["&7Выпив этот напиток, вы сможете дышать под водой на несколько минут."]
+			id: "262A5DB9C87A0854"
+			rewards: [{
+				id: "5FBA15EAE0F14791"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "78A5A3E07EC69928"
+				item: "enchanted:brew_of_the_depths"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: [
+				"&7Это отвар делает выпивающего до неузнаваемости гротескным, не позволяя приближающимся к нему мобам приблизиться."
+				""
+				"&7Кроме того, служит основой для большинства проклятий."
+			]
+			id: "2A0DA391E309349D"
+			rewards: [{
+				id: "46DAC6E7BC307714"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0BA623809B83AFD3"
+				item: "enchanted:brew_of_the_grotesque"
+				type: "item"
+			}]
+			title: "Я уродливый?"
+			x: 10.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: [
+				"&7Летающая мазь — это жидкость, которая, кажется, бросает вызов гравитации. Все, что им пропитано, обретет свойство полета, включая игроков, которые его выпили."
+				""
+				"&7Используется для настоя на метлах."
+			]
+			id: "6A61EAA567B225F7"
+			rewards: [{
+				id: "27390792CCCC7021"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Виээ"
+			tasks: [{
+				id: "7FD4E337254FE263"
+				item: "enchanted:flying_ointment"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: [
+				"&7Happenstance Oil, как говорят, позволяет ведьмам заглянуть в будущее и поэтому используется для наполнения хрустальных шаров."
+				""
+				"&7Употребление этого предмета на короткое время даст ночное видение."
+			]
+			id: "7525C57B0FD6C5A6"
+			rewards: [{
+				id: "4602BF41E0ABADB3"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6A4B9128C123B3DE"
+				item: "enchanted:happenstance_oil"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: [
+				"&7Mystic Unguent — любопытная смесь, позволяющая предмету придавать форму мыслям."
+				""
+				"&7Используется в настое мистической ветки. Употребление его ослабит вас."
+			]
+			id: "67FC67E1E5581EEE"
+			rewards: [{
+				id: "2924DE6D0CE8703B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5384EC55BAA94CE0"
+				item: "enchanted:mystic_unguent"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: [
+				"&7Суп из красного камня служит основой для других настоев и отваров, кроме этого, похоже, он оказывает очень мало эффектов."
+				""
+				"&7Употребление супа из красного камня может на короткое время улучшить ваше здоровье."
+			]
+			id: "11FA7F7B0F3EDD81"
+			rewards: [{
+				id: "44858AF6C942ABD7"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6A475F37DA95457F"
+				item: "enchanted:redstone_soup"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: [
+				"&7Душа Мира — это продукт супа из красного камня, наполненного энергией природы, который используется для настоев человека."
+				""
+				"&7Этот настой чрезвычайно токсичен, и его нельзя употреблять."
+			]
+			id: "593DAD1F132CB7E0"
+			rewards: [{
+				id: "08C70A7FF0DA97CE"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4E12F1FB56B41EE9"
+				item: "enchanted:soul_of_the_world"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: [
+				"&7Spirit of Otherwhere — это еще один вариант супа из красного камня, наделенный теми же свойствами, что и Край и его обитатели."
+				""
+				"&7Этот настой чрезвычайно токсичен, и его нельзя употреблять."
+			]
+			id: "192ED68195347AC4"
+			tasks: [{
+				id: "1A33CA9CB9448720"
+				item: "enchanted:spirit_of_otherwhere"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["23C2C4580B40658E"]
+			id: "056AAAB76704C89A"
+			rewards: [
+				{
+					count: 12
+					id: "1048D2FCD3AF0559"
+					item: "enchanted:mutandis"
+					type: "item"
+				}
+				{
+					id: "0A0DC18AC813055D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Мутандис — это мутаген, используемый для мутации растений в другие виды, которые вы обычно не можете получить. Использование этого вещества на небольшом растении, таком как трава, саженцы и цветы, превратит его в другое."
+			tasks: [{
+				id: "04FBF755F0AB3D0F"
+				item: "enchanted:mutandis"
+				type: "item"
+			}]
+			title: "Мутандис 2"
+			x: 8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["056AAAB76704C89A"]
+			id: "080718302F9FE88D"
+			rewards: [
+				{
+					count: 8
+					id: "6BAA0E054F7A5443"
+					item: "enchanted:mutandis_extremis"
+					type: "item"
+				}
+				{
+					id: "7D22A8BD306D86E5"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Мутандис Экстремис, улучшенная форма мутандиса, способна мутировать многостадийные растения, такие как кактус, сахарный тростник и пшеница. Кроме того, он может делать все, что могут делать обычные мутандис."
+			tasks: [{
+				id: "747AE4CB3B4A79BE"
+				item: "enchanted:mutandis_extremis"
+				type: "item"
+			}]
+			title: "Мутандис Экстремис 2"
+			x: 7.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["522A912346A57666"]
+			description: [
+				"&7Используйте помазочную пасту на обычном котле, чтобы превратить его в ведьмин котел."
+				""
+				"&7Варево можно приготовить, наполнив котел водой и бросив в него нужные предметы в правильном порядке."
+			]
+			id: "10852CA14BB38CE4"
+			rewards: [{
+				id: "714E366F60FE7A04"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Не белый краситель"
+			tasks: [{
+				id: "5BCFD9BF955B698F"
+				item: "enchanted:anointing_paste"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.3d
+		}
+		{
+			dependencies: ["23C2C4580B40658E"]
+			description: [
+				"&7Еще одно применение ведьминого котла — варить пищу и готовить ее без использования топлива. Это эффективный метод приготовления, который подходит для большинства продуктов питания."
+				""
+				"&7В настоящее время работает только с ванильной едой."
+			]
+			id: "1A3DC0166A287963"
+			rewards: [{
+				id: "37DCE109337A400C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				icon: "minecraft:beef"
+				id: "51CFAD0DB46C23C2"
+				item: "minecraft:beef"
+				type: "item"
+			}]
+			title: "Кипящая еда"
+			x: 9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["23C2C4580B40658E"]
+			description: ["&7Капля удачи — это жидкость, которая увеличивает удачу любого, кто ее выпьет, и может использоваться в обрядах или создании магических предметов. Его основное применение – приготовление пива."]
+			id: "017FC45D6B891C91"
+			rewards: [
+				{
+					id: "5647B73FE03C86E7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5DB16C82CF209E3B"
+					item: "things:luck_of_the_irish"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "30969EFEFCE859C3"
+				item: "enchanted:drop_of_luck"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["23C2C4580B40658E"]
+			description: ["&7Золотой мел используется для создания символа сердца в виде магического круга, для активации которого необходимо щелкнуть правой кнопкой мыши. Ни один обряд не будет работать без символа сердца."]
+			id: "13423182590A5B84"
+			rewards: [{
+				id: "661D441624FDB75D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3D50369B255B5A1E"
+				item: {
+					Count: 1
+					id: "enchanted:golden_chalk"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["23C2C4580B40658E"]
+			description: [
+				"&7Инфернальный мел, также называемый мелом Пустоты, представляет собой темно-красный мел, который кажется горящим."
+				""
+				"&7Адский мел используется в большинстве ритуалов, связанных с Пустотой, демоническими существами или ужасными существами."
+				""
+				"&7Должен быть создан в Котле."
+			]
+			id: "40B9DEF0584606C4"
+			rewards: [
+				{
+					id: "65F33494EF2BEF00"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "0A6DEA348D5C4C1E"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6BFAB73EAA7916C4"
+				item: {
+					Count: 1
+					id: "enchanted:nether_chalk"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["23C2C4580B40658E"]
+			description: [
+				"&7Несмотря на то, что бородавки Пустоты стоят дорого, их можно синтезировать в Котле в случае, если Ведьма не может найти их обычными способами."
+				""
+				"&7Не рекомендуется этого делать, поскольку это дорого и неэффективно."
+			]
+			id: "43A1C4B1FF991ADE"
+			rewards: [{
+				id: "108B806C59E0F2E8"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "7313940081164A8C"
+				item: "minecraft:nether_wart"
+				type: "item"
+			}]
+			title: "Пустота Бородавки"
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["23C2C4580B40658E"]
+			description: ["&7Otherwhere Мел — это мел насыщенного фиолетового цвета, обычно используемый для ритуалов, включающих телепортацию/перемещение, перемещение или Конец времен (Конец)."]
+			id: "1B8AC63851FE70A2"
+			rewards: [{
+				id: "3977C7C7C9DF4FBD"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "773FCD0ABF116B34"
+				item: {
+					Count: 1
+					id: "enchanted:otherwhere_chalk"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["24DE04A86FFBCD7F"]
+			description: ["&7В этом разделе подробно описана ведьминская печь и ее побочные продукты, используемые в магических целях."]
+			icon: "enchanted:fume_funnel"
+			id: "156FC17E34F3328E"
+			rewards: [
+				{
+					id: "1E976AC4DDDC03B5"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1AAD83C9E1F28DFA"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "175F9E502A4298B2"
+				title: "Сбор дыма"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["156FC17E34F3328E"]
+			description: [
+				"&7Ведьминская печь — это модифицированная печь, используемая для сбора побочных продуктов в глиняном кувшине. Если печь отключена, эта печь не может обрабатывать руду."
+				""
+				"&7Дымовые воронки и дымовые воронки с фильтром можно размещать с каждой стороны, чтобы увеличить выход побочных продуктов."
+			]
+			id: "50C40DFDA5D0FDFF"
+			rewards: [
+				{
+					count: 12
+					id: "1D424EA0AB1EBC99"
+					item: "enchanted:clay_jar"
+					type: "item"
+				}
+				{
+					id: "78F77CAA96D87D1E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Я забыл выключить духовку?"
+			tasks: [{
+				id: "13DF225D60A7006B"
+				item: "enchanted:witch_oven"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["50C40DFDA5D0FDFF"]
+			description: ["&7Береза ​​– дерево исцеления и защиты. Из-за серебристого цвета это дерево иногда называют «Белой леди леса» и ассоциируют с богиней Бригидой."]
+			id: "1BFA28FC4984B705"
+			rewards: [{
+				id: "2BDC5522410F081B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5DB38E2306E53D47"
+				item: "enchanted:breath_of_the_goddess"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["50C40DFDA5D0FDFF"]
+			description: [
+				"&7Рогатый бог, иногда называемый Дубовым королем, — это викканское божество, основанное на Цернунносе, символизирующее мудрость, молодость и силу."
+				""
+				"&7Говорят, что дым, исходящий от дуба, является выдохом Рогатого Бога и несет в себе некоторые связанные с ним свойства."
+			]
+			id: "2BB14A1E75713B7F"
+			rewards: [{
+				id: "5D4CE1B9DD9FE507"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6C750EBCD887ED78"
+				item: "enchanted:exhale_of_the_horned_one"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["50C40DFDA5D0FDFF"]
+			description: [
+				"&7Диоксид серы, называемый неприятными парами, представляет собой бесцветный газ с очень резким запахом."
+				""
+				"&7Может быть токсичным в высоких концентрациях, ведьмам следует избегать открытия банки."
+			]
+			id: "2CF066B6BB9E8EEB"
+			rewards: [{
+				id: "03BD574E4183C663"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Это твое дыхание?"
+			tasks: [{
+				id: "054F0876F774FD49"
+				item: "enchanted:foul_fume"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["50C40DFDA5D0FDFF"]
+			description: [
+				"&7В кельтских преданиях ели связаны с рождением божественного ребенка и являются символом возрождения, что является общей темой в мифологии деревьев."
+				""
+				"&7Несмотря на это, дрова из них получаются хорошие."
+			]
+			id: "08F4ECBF7A7821E6"
+			rewards: [
+				{
+					id: "5AD681888CC2EDB7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "70CBE50BF3A407A8"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5FC5BE1D63B51037"
+				item: "enchanted:hint_of_rebirth"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["50C40DFDA5D0FDFF"]
+			description: [
+				"&7Боярышник можно использовать для сбора мощного очищающего средства под названием Ордур Чистоты, которое используется при создании любых чистых веществ."
+				""
+				"&7Это дерево посвящено богиням Айне и Бригид."
+			]
+			id: "0E6DF5CEDADDB050"
+			rewards: [{
+				id: "22B5EAC404F96C8A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "769417EA15359519"
+				item: "enchanted:odour_of_purity"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["50C40DFDA5D0FDFF"]
+			description: [
+				"&7Священное дерево Ольха, символизирующее саму природу, кажется, истекает кровью, когда его срезают, и приносит всем несчастья. Считается, что в дереве заключены души каких-то предков."
+				""
+				"&7Дымы, образующиеся при горении, можно собирать, сохраняя при этом эффект."
+			]
+			id: "007B5E4FE8428B09"
+			rewards: [{
+				id: "241C0B82A4B84F84"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "123FA8F41BFB1A47"
+				item: "enchanted:reek_of_misfortune"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["50C40DFDA5D0FDFF"]
+			description: [
+				"&7Магическая сила рябины редко встречается, и поэтому она может быть мощным источником энергии."
+				""
+				"&7Запах магии — это концентрированная магическая энергия, обеспечивающая некоторую защиту от злых существ."
+			]
+			id: "58A247BFBAB9DC76"
+			rewards: [{
+				id: "75C09BAF0E4E13DE"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5043E1409551C194"
+				item: "enchanted:whiff_of_magic"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["24DE04A86FFBCD7F"]
+			description: ["&7В этом разделе подробно описана винокурня и способы ее использования для создания магических веществ."]
+			id: "392DD827C1A89426"
+			rewards: [
+				{
+					id: "64613FCF91E58238"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 12
+					id: "4DEB29809A3DFC84"
+					item: "enchanted:clay_jar"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1D1065A5D6DD8FAC"
+				item: "enchanted:distillery"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			id: "036FCBF7425889C1"
+			rewards: [{
+				id: "2C727F43CD858D59"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "316ADD3E4ED6D6C9"
+				item: "enchanted:demonic_blood"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			id: "09BF6E4F6D1A3B5E"
+			rewards: [{
+				id: "56861B8DD6BC8793"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6905834A08C7A8DE"
+				item: "enchanted:diamond_vapour"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			id: "2F6AB0640E4CD002"
+			rewards: [{
+				id: "23024B5009A91617"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7E875F7610179987"
+				item: "enchanted:ender_dew"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			description: [
+				"&7Диоксид серы, называемый неприятными парами, представляет собой бесцветный газ с очень резким запахом."
+				""
+				"&7Может быть токсичным в высоких концентрациях, ведьмам следует избегать открытия банки."
+			]
+			id: "297896F8CC866077"
+			rewards: [
+				{
+					id: "4A22FCB1A0775A9E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "16930BEC0B8B24E4"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Это твое дыхание?"
+			tasks: [{
+				id: "63D30E6C5F7A6DE0"
+				item: "enchanted:foul_fume"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			description: ["&7Хотя добыча светящейся пыли по-прежнему является эффективным способом, вы также можете создать ее с помощью винокурни."]
+			id: "19C640D645BCCFF5"
+			rewards: [{
+				id: "6E496702CC1E0EC7"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "75233B0D3FC4AE85"
+				item: "minecraft:glowstone_dust"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			id: "1A845919E54304AB"
+			rewards: [{
+				id: "105DA9C20FFB6A5F"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "282314E2915BB903"
+				item: "enchanted:gypsum"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			description: [
+				"&7Боярышник можно использовать для сбора мощного очищающего средства под названием Ордур Чистоты, которое используется при создании любых чистых веществ."
+				""
+				"&7Это дерево посвящено богиням Айне и Бригид."
+			]
+			id: "7C9053AAA7862F35"
+			rewards: [{
+				id: "245EC48693887513"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "696CB80D91260773"
+				item: "enchanted:odour_of_purity"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			id: "2257E0A4E1C8AC7B"
+			rewards: [{
+				id: "4D040AFE80F9227C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "391D63D35FE88B49"
+				item: "enchanted:oil_of_vitriol"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			description: [
+				"&7Священное дерево Ольха, символизирующее саму природу, кажется, истекает кровью, когда его срезают, и приносит всем несчастья. Считается, что в дереве заключены души каких-то предков."
+				""
+				"&7Дымы, образующиеся при горении, можно собирать, сохраняя при этом эффект."
+			]
+			id: "7C4046654A263CE3"
+			rewards: [
+				{
+					id: "244F258BF1C3A039"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6AB7F7FACE672667"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "093C614C5C7EE372"
+				item: "enchanted:reek_of_misfortune"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			id: "1277E8AD25A2DA0E"
+			rewards: [{
+				id: "76642400050CA0B5"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "576FE4C3FEBF0618"
+				item: "enchanted:refined_evil"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			id: "5F163AF0E7E7E28A"
+			rewards: [{
+				id: "1720556DFAEB61EA"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0FAAFD6C1D682F73"
+				item: "minecraft:slime_ball"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			id: "6049A73E67B739DB"
+			rewards: [{
+				id: "36171ABC286461BF"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "11EFE26C7F76D1BA"
+				item: "enchanted:tear_of_the_goddess"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			description: [
+				"&7Магическая сила рябины редко встречается, и поэтому она может быть мощным источником энергии."
+				""
+				"&7Запах магии — это концентрированная магическая энергия, обеспечивающая некоторую защиту от злых существ."
+			]
+			id: "40DD1AFB0E6B8DB0"
+			rewards: [
+				{
+					id: "0E7AB31FEDA1EED3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "314259AFABF09695"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "3C5A0898FA9785E8"
+				item: "enchanted:whiff_of_magic"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3B45C160EDC3E1D7"]
+			description: ["&7В этом разделе подробно описан процесс выполнения ритуала магии круга."]
+			icon: {
+				Count: 1
+				id: "enchanted:golden_chalk"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "75E4EA90D9D93054"
+			rewards: [{
+				id: "77FB3A57F8CC7B96"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "2D7A3CAB9E56A3A2"
+				type: "checkmark"
+			}]
+			title: "Выполнение обрядов"
+			x: -4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5B558DB5BB091F2C"]
+			description: ["&7Магия кругов — это практика использования меловых кругов или других материалов в сочетании с предметами-фокусами для сбора магической энергии из окружающей среды и достижения желаемого эффекта."]
+			icon: {
+				Count: 1
+				id: "enchanted:circle_talisman"
+				tag: {
+					circle_magic_shape_map: {
+						"enchanted:large_circle": "enchanted:otherwhere_chalk"
+					}
+				}
+			}
+			id: "3B45C160EDC3E1D7"
+			rewards: [{
+				id: "5C27158D9EC63B76"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "7D0EA479EF342453"
+					item: {
+						Count: 1
+						id: "enchanted:golden_chalk"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "50EA884405F9A7DF"
+					item: {
+						Count: 1
+						id: "enchanted:ritual_chalk"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Магия Круга"
+			x: -2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["75E4EA90D9D93054"]
+			description: [
+				"&7Чтобы провести обряд, сначала необходимо построить правильные круги мелом. В обрядах можно использовать три типа мела; ритуальные, инфернальные и прочие, которые размещаются вокруг символа сердца, нарисованного золотым мелом."
+				""
+				"&7Каждый обряд требует подходящего количества силы от алтаря и предметов-фокусов."
+			]
+			icon: {
+				Count: 1
+				id: "enchanted:ritual_chalk"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4596FE789462F045"
+			rewards: [{
+				id: "0A8E7E5A04B82196"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "25CE06FD5EF7B9BD"
+				title: "Проведение обряда"
+				type: "checkmark"
+			}]
+			x: -7.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4596FE789462F045"]
+			description: ["&7В этом разделе подробно описаны обряды, предназначенные для привязки магического эффекта или свойства к объекту."]
+			icon: "minecraft:chain"
+			id: "307C0DD2A98811B5"
+			rewards: [{
+				id: "57E4C1C551F34E95"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "28377B55EA61C219"
+				title: "Связывающие обряды"
+				type: "checkmark"
+			}]
+			x: -9.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["307C0DD2A98811B5"]
+			description: ["&7Используйте этот обряд, чтобы привязать к себе фамильяра, который может давать бонусы ведьмам."]
+			icon: {
+				Count: 1
+				id: "enchanted:arthana"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "401928D63E6BD7DB"
+			tasks: [{
+				id: "73302424688C8C1E"
+				type: "checkmark"
+			}]
+			title: "Знакомый Ритуал"
+			x: -8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["307C0DD2A98811B5"]
+			description: ["&7Этот обряд связывания используется для привязки меловых кругов правильной конфигурации к Круглому Талисману. Эти круги можно разместить в другом месте с помощью талисмана, и связанный круг высвободится в мир."]
+			icon: "enchanted:circle_talisman"
+			id: "0C06A9C24B21904F"
+			rewards: [{
+				id: "6795044522B666F0"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "41DFD5955F637C83"
+				title: "Талисман Ритуал"
+				type: "checkmark"
+			}]
+			x: -10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4596FE789462F045"]
+			description: ["&7Использование магии для питания заряженного объекта называется зарядкой. Это работает с игроками, существами и неодушевленными объектами."]
+			icon: "enchanted:attuned_stone"
+			id: "41D1D201D61A0913"
+			rewards: [{
+				id: "5676307D3B743E1D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "773D34772AD1F014"
+				title: "Зарядные обряды"
+				type: "checkmark"
+			}]
+			x: -9.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["41D1D201D61A0913"]
+			description: ["&7Соберите силу, чтобы наполнить настроенный камень магической энергией. Этот камень можно использовать для различных целей, например, вместо алтаря или создания магических предметов."]
+			id: "07F0EF02D2614E5D"
+			rewards: [
+				{
+					id: "1D6AF98A29A3C060"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 5
+					id: "15BFC703BB5250ED"
+					item: "enchanted:attuned_stone"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7B4636800B47B00D"
+				item: "enchanted:attuned_stone_charged"
+				type: "item"
+			}]
+			x: -11.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["4596FE789462F045"]
+			description: ["&7Обряды существ используются для изменения или ограничения поведения существ, находящихся под воздействием круга. Обряды этого типа часто можно использовать для защиты."]
+			icon: "minecraft:bat_spawn_egg"
+			id: "1597CAC3E8A7377E"
+			rewards: [{
+				id: "2C27ACBAC366747D"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "С участием существа"
+			tasks: [{
+				id: "37FB522891AF016D"
+				title: "Обряды существ"
+				type: "checkmark"
+			}]
+			x: -9.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1597CAC3E8A7377E"]
+			description: [
+				"&7Не позволяйте монстрам покинуть круг."
+				""
+				"&7Хотя и эффект, этот барьер, конечно, не является непроницаемым. Высокие скорости или телепортация могут заставить монстра сбежать."
+			]
+			icon: "minecraft:iron_bars"
+			id: "30FE56434A7AFF73"
+			tasks: [{
+				id: "64728E32408D18C9"
+				title: "Тюремное заключение"
+				type: "checkmark"
+			}]
+			x: -11.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1597CAC3E8A7377E"]
+			description: [
+				"&7Призывает непроницаемый купол, сквозь который могут пройти только крадущиеся игроки."
+				""
+				"&7Доступны в разных размерах."
+			]
+			icon: {
+				Count: 1
+				id: "paladins:iron_kite_shield"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "45A7D8038588E461"
+			tasks: [{
+				id: "1F838F16FED0BA1F"
+				title: "Защита"
+				type: "checkmark"
+			}]
+			x: -11.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["1597CAC3E8A7377E"]
+			description: [
+				"&7Не допускайте попадания монстров в Круг."
+				""
+				"&7Несмотря на свою эффективность, этот барьер, безусловно, не является непреодолимым. Высокие скорости могут привести к тому, что монстр отскочит внутрь круга."
+			]
+			icon: "minecraft:feather"
+			id: "379078E43DD9DFE3"
+			rewards: [{
+				id: "38D77EEC8610CB9D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "1EEB48E2483538FE"
+				title: "Святость"
+				type: "checkmark"
+			}]
+			x: -10.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["4596FE789462F045"]
+			description: ["&7Проклятия — это вредоносная форма магии круга, предназначенная для причинения вреда конкретному человеку в течение длительного периода времени."]
+			icon: "endrem:cursed_eye"
+			id: "51E951EE8CE87653"
+			rewards: [{
+				id: "0F2F068E7610B72B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "061A84CE3F8F91EE"
+				title: "Проклятия"
+				type: "checkmark"
+			}]
+			x: -7.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["51E951EE8CE87653"]
+			description: ["&7Проклятия по своей сути такие же, как и любая другая магия круга, однако уровень проклятия увеличивается в зависимости от навыков заклинателя. Ведьмы и чернокнижники, имеющие знакомого кота, или те, кто проводит обряд с шабашем, будут более искусны в проклятии других."]
+			icon: "minecraft:skeleton_skull"
+			id: "279BB02B704D8149"
+			rewards: [{
+				id: "46EF4291BB72D857"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "1D5B4A95C324AD08"
+				title: "Наложение проклятий"
+				type: "checkmark"
+			}]
+			x: -5.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["51E951EE8CE87653"]
+			description: ["&7Единственный известный способ снять проклятие с больного человека – провести соответствующий обряд снятия проклятия."]
+			icon: "betterarcheology:creeper_fossil_head"
+			id: "14301CB90C114A3A"
+			rewards: [{
+				id: "661EC0E4DE7DFD2F"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7DB89947819B57A2"
+				title: "Снятие проклятий"
+				type: "checkmark"
+			}]
+			x: -7.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4596FE789462F045"]
+			description: ["&7Некоторые объекты могут быть наделены магическими свойствами, чтобы помочь пользователю. Это называется инфузией."]
+			icon: "soulsweapons:infused_blackstone"
+			id: "5C6FEDC36F9CDCA3"
+			rewards: [{
+				id: "1607E7F0B3D59624"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "503EFA6E02738B5D"
+				title: "Инфузионные Ритуалы"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5C6FEDC36F9CDCA3"]
+			description: [
+				"&7Наделите стандартную метлу способностью летать, позволяя ведьме или колдуну ездить на ней."
+				""
+				"&7Элементы управления по умолчанию: WASD, пробел/L и c/v."
+			]
+			id: "46690325565C8E97"
+			rewards: [{
+				id: "68F96FD23D954500"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "513F79C3DDBA9597"
+				item: "enchanted:enchanted_broomstick"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["1597CAC3E8A7377E"]
+			description: ["&7Призовите фамильяра, привязанного к заклинателю обряда, заставив его телепортироваться в круг заклинания. Этот обряд способен вызвать уволенных или умерших фамильяров."]
+			icon: "mcwholidays:cat_wall_deco_1"
+			id: "40DC2AD2DDB5CB21"
+			rewards: [{
+				id: "3599D51352218EA1"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0A6926C04AA50CEA"
+				title: "Призвать знакомого"
+				type: "checkmark"
+			}]
+			x: -8.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4596FE789462F045"]
+			description: ["&7Ритуалы перемещения направлены на транспортировку объектов из y в z."]
+			icon: {
+				Count: 1
+				id: "enchanted:otherwhere_chalk"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7ECECF07C599F6CD"
+			rewards: [{
+				id: "3AB6613B4E9B9873"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6886F59A86B6DC58"
+				title: "Транспонирование"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7ECECF07C599F6CD"]
+			description: ["&7Перенесите все полезное железо из-под круга на поверхность, оставив после себя камень."]
+			icon: "minecraft:raw_iron"
+			id: "748177D51D81616D"
+			rewards: [
+				{
+					count: 32
+					id: "5493F12F910EBEB4"
+					item: "minecraft:raw_iron"
+					type: "item"
+				}
+				{
+					id: "25A4084CD3E0E320"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "375DA6E02368FEEA"
+				item: "minecraft:raw_iron"
+				type: "item"
+			}]
+			title: "Транспонировать железо"
+			x: -2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4596FE789462F045"]
+			description: [
+				"&7Существует множество Мировых обрядов, которые изменяют мир вокруг Магического Круга или вызывают/обрабатывают предметы."
+				""
+				"&7Часто это может оказаться опасным."
+				""
+				""
+				"&7Ритуалы включают в себя: поджаривание еды, вызов леса по кругу, вызов грозы, вызов затмения, выращивание растений, лечение животных и лечение жителей деревни."
+			]
+			icon: "minecraft:oak_sapling"
+			id: "4EC000B13E071D0A"
+			rewards: [{
+				id: "6AA7F1992F16322C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "4C7D19F20F2CC49A"
+				title: "В мировых ритуалах"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: 11.0d
+		}
+	]
+	subtitle: ["Enchanted:Witchcraft"]
+	title: "&c Колдовство \\& Ритуалы"
+}

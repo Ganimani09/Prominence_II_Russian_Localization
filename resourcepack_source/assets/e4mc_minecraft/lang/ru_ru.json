@@ -1,0 +1,7 @@
+{
+  "text.e4mc_minecraft.domainAssigned": "Локальная игра открыта. IP: [%s]",
+  "text.e4mc_minecraft.closeServer": "Локальная игра закрыта",
+  "text.e4mc_minecraft.serverAlreadyClosed": "Локальная игра не открыта",
+  "text.e4mc_minecraft.clickToStop": " (команда /e4mc для закрытия/рестарта)",
+  "text.e4mc_minecraft.error": "Ошибка e4mc"
+}

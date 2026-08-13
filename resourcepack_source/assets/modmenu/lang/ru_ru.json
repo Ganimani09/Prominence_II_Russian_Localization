@@ -1,0 +1,11 @@
+{
+  "modmenu.searchTerms.hasUpdate": "версия обновлений",
+  "modmenu.experimental": "(Проверка обновлений мод-меню является экспериментальной!)",
+  "option.modmenu.game_menu_button_style": "Меню игры",
+  "option.modmenu.game_menu_button_style.below_bugs": "Ниже ошибок",
+  "option.modmenu.game_menu_button_style.replace_bugs": "Заменить ошибки",
+  "option.modmenu.game_menu_button_style.icon": "Икона",
+  "option.modmenu.quick_configure": "Быстрая настройка",
+  "option.modmenu.quick_configure.true": "Включено",
+  "option.modmenu.quick_configure.false": "Неполноценный"
+}

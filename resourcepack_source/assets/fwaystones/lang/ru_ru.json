@@ -1,0 +1,9 @@
+{
+  "fwaystones.gui.contains_subsequence": "Поиск подпоследовательности букв",
+  "fwaystones.gui.dimension_tooltip": "Размер: %s",
+  "fwaystones.config.tooltip.lock_search": "Не выбирать автоматический поиск",
+  "fwaystones.config.tooltip.unlock_search": "Автоматический выбор поиска",
+  "fwaystones.config.tooltip.make_global": "Сделать путевой камень глобальным",
+  "fwaystones.config.tooltip.make_non_global": "Сделать waystone неглобальным",
+  "text.config.fwaystones/config.option.worldgen.unbreakable_generated_waystones": "Должны ли сгенерированные Путевые камни быть неразрушимыми?"
+}

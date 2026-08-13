@@ -1,0 +1,19 @@
+{
+  "block.kibe.blue_elevator": "Синий лифт",
+  "item.kibe.measuring_tape": "Измерительная лента",
+  "item.kibe.blue_rune": "Синяя Руна",
+  "item.kibe.blue_glider": "Синий планер",
+  "chat.kibe.measuring_tape.measuring_between_dimensions": "Невозможно измерить расстояние между измерениями!",
+  "chat.kibe.measuring_tape.result": "Измерение: %s",
+  "chat.kibe.measuring_tape.clear": "Очистка измерения",
+  "chat.kibe.measuring_tape.unit": "блоки",
+  "tooltip.kibe.check_for_owner": "Проверить владельца",
+  "tooltip.kibe.check_for_owner_status": "§9Проверьте владельца: %s",
+  "tooltip.kibe.lore.check_for_owner": "§5§oЗагрузчик фрагментов работает только тогда, когда владелец онлайн.",
+  "tooltip.kibe.lore.not_owner": "§c§oВы не являетесь владельцем этого загрузчика фрагментов",
+  "tooltip.kibe.lore.measuring_tape.start": "Щелкните правой кнопкой мыши блок, чтобы начать измерение!",
+  "tooltip.kibe.lore.measuring_tape.measuring_from": "Измерение от [%s, %s, %s]",
+  "tooltip.kibe.lore.measuring_tape.measuring_to": "Измерение от [%s, %s, %s] до [%s, %s, %s]",
+  "tooltip.kibe.lore.measuring_tape.measuring_2": "Щелкните правой кнопкой мыши другой блок, чтобы завершить измерение.",
+  "tooltip.kibe.lore.measuring_tape.measuring_3": "Нажмите правую кнопку мыши, чтобы очистить измерение."
+}

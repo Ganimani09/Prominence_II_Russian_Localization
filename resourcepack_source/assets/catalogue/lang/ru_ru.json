@@ -1,0 +1,16 @@
+{
+  "fml.menu.mods.filter_updates": "Показать моды с обновлениями",
+  "catalogue.gui.internal_libraries": "Показать библиотеки",
+  "catalogue.gui.no_selection": "Мод не выбран...",
+  "catalogue.gui.mod_list": "Моды",
+  "catalogue.gui.search": "Поиск",
+  "catalogue.gui.config": "Конфиг",
+  "catalogue.gui.open_mods_folder": "Открыть папку с модами",
+  "catalogue.gui.licenses": "Лицензии: %s",
+  "catalogue.gui.authors": "Автор(ы): %s",
+  "catalogue.gui.contributors": "Принимали участие: %s",
+  "catalogue.gui.credits": "Соавторы: %s",
+  "catalogue.gui.version": "Версия: %s",
+  "catalogue.gui.update_available": "Обновление: %s",
+  "catalogue.gui.info": "Меню сделано с помощью мода Catalogue. Узнать больше можно на CurseForge (нажми)"
+}
